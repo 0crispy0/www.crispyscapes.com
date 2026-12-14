@@ -1,3 +1,7 @@
 # Pricing spreadsheets — keep local only
 images/site/Website pricing.xlsx
 images/site/Crispy Scapes Pricing Calculator.xlsx
+
+# Personal tax files — never publish
+Tax*.xlsx
+.~lock.*#
