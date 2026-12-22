@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.crispyscapes.com/sitemap.xml
+Sitemap: https://crispyscapes.com/sitemap.xml

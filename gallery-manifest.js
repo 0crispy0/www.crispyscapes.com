@@ -5,7 +5,9 @@ var GALLERY_DATA = [
     "categories": [
       "nsw"
     ],
-    "title": "Black Beach"
+    "title": "Black Beach",
+    "w": 1024,
+    "h": 680
   },
   {
     "src": "images/nsw/bombo-quarry-sunset.webp",
@@ -13,14 +15,18 @@ var GALLERY_DATA = [
       "nsw",
       "favourites"
     ],
-    "title": "Bombo Quarry Sunset"
+    "title": "Bombo Quarry Sunset",
+    "w": 512,
+    "h": 768
   },
   {
     "src": "images/nsw/camping-knp.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Camping KNP"
+    "title": "Camping KNP",
+    "w": 1024,
+    "h": 422
   },
   {
     "src": "images/nsw/cathedral-cave-sunrise.webp",
@@ -28,169 +34,135 @@ var GALLERY_DATA = [
       "nsw",
       "favourites"
     ],
-    "title": "Cathedral Cave Sunrise"
+    "title": "Cathedral Cave Sunrise",
+    "w": 512,
+    "h": 768
   },
   {
     "src": "images/nsw/cathedral-cave-trail.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Cathedral Cave Trail"
+    "title": "Cathedral Cave Trail",
+    "w": 512,
+    "h": 768
   },
   {
     "src": "images/nsw/cathedral-rocks-sunrise.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Cathedral Rocks Sunrise"
+    "title": "Cathedral Rocks Sunrise",
+    "w": 1024,
+    "h": 576
   },
   {
     "src": "images/nsw/cathedral-rocks-trail.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Cathedral Rocks Trail"
+    "title": "Cathedral Rocks Trail",
+    "w": 468,
+    "h": 768
   },
   {
     "src": "images/nsw/dead-horse-gap.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Dead Horse Gap"
+    "title": "Dead Horse Gap",
+    "w": 825,
+    "h": 1080
   },
   {
     "src": "images/nsw/dead-horse-thredbo.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Dead Horse Thredbo"
+    "title": "Dead Horse Thredbo",
+    "w": 571,
+    "h": 768
   },
   {
     "src": "images/nsw/dorrigo.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Dorrigo"
+    "title": "Dorrigo",
+    "w": 1024,
+    "h": 464
   },
   {
     "src": "images/nsw/figure-of-8.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Figure Of 8"
+    "title": "Figure of 8",
+    "w": 512,
+    "h": 768
   },
   {
     "src": "images/nsw/first-light-cathedral.webp",
     "categories": [
       "nsw"
     ],
-    "title": "First Light Cathedral"
+    "title": "First Light Cathedral",
+    "w": 512,
+    "h": 768
   },
   {
     "src": "images/nsw/glow-knp.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Glow KNP"
+    "title": "Glow KNP",
+    "w": 1024,
+    "h": 576
   },
   {
     "src": "images/nsw/hanging-rock.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Hanging Rock"
+    "title": "Hanging Rock",
+    "w": 1024,
+    "h": 1024
   },
   {
     "src": "images/nsw/helensburgh-tunnel.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Helensburgh Tunnel"
+    "title": "Helensburgh Tunnel",
+    "w": 476,
+    "h": 768
   },
   {
     "src": "images/nsw/horsehead-rock.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Horsehead Rock"
+    "title": "Horsehead Rock",
+    "w": 512,
+    "h": 768
   },
   {
     "src": "images/nsw/jamberoo.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Jamberoo"
+    "title": "Jamberoo",
+    "w": 1024,
+    "h": 362
   },
   {
     "src": "images/nsw/jetty-bermagui.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Jetty Bermagui"
-  },
-  {
-    "src": "images/nsw/kiama.webp",
-    "categories": [
-      "nsw"
-    ],
-    "title": "Kiama"
-  },
-  {
-    "src": "images/nsw/lake-illawarra.webp",
-    "categories": [
-      "nsw"
-    ],
-    "title": "Lake Illawarra"
-  },
-  {
-    "src": "images/nsw/minnamurra.webp",
-    "categories": [
-      "nsw"
-    ],
-    "title": "Minnamurra"
-  },
-  {
-    "src": "images/nsw/phantom-cave.webp",
-    "categories": [
-      "nsw"
-    ],
-    "title": "Phantom Cave"
-  },
-  {
-    "src": "images/nsw/sea-cliff-bridge.webp",
-    "categories": [
-      "nsw"
-    ],
-    "title": "Sea Cliff Bridge"
-  },
-  {
-    "src": "images/nsw/seamans-hut.webp",
-    "categories": [
-      "nsw",
-      "favourites"
-    ],
-    "title": "Seamans Hut"
-  },
-  {
-    "src": "images/nsw/snow-gum.webp",
-    "categories": [
-      "nsw"
-    ],
-    "title": "Snow Gum"
-  },
-  {
-    "src": "images/nsw/south-ramshead.webp",
-    "categories": [
-      "nsw"
-    ],
-    "title": "South Ramshead"
-  },
-  {
-    "src": "images/nsw/stack-island-2.webp",
-    "categories": [
-      "nsw"
-    ],
-    "title": "Stack Island 2"
+    "title": "Jetty Bermagui",
+    "w": 1024,
+    "h": 1024
   },
   {
     "src": "images/nsw/stack-island.webp",
@@ -198,56 +170,145 @@ var GALLERY_DATA = [
       "nsw",
       "favourites"
     ],
-    "title": "Stack Island"
+    "title": "Stack Island",
+    "w": 512,
+    "h": 768
+  },
+  {
+    "src": "images/nsw/lake-illawarra.webp",
+    "categories": [
+      "nsw"
+    ],
+    "title": "Lake Illawarra",
+    "w": 432,
+    "h": 768
+  },
+  {
+    "src": "images/nsw/minnamurra.webp",
+    "categories": [
+      "nsw"
+    ],
+    "title": "Minnamurra",
+    "w": 1024,
+    "h": 666
+  },
+  {
+    "src": "images/nsw/phantom-cave.webp",
+    "categories": [
+      "nsw"
+    ],
+    "title": "Phantom Cave",
+    "w": 1024,
+    "h": 576
+  },
+  {
+    "src": "images/nsw/sea-cliff-aerial.webp",
+    "categories": [
+      "nsw"
+    ],
+    "title": "Sea Cliff Aerial",
+    "w": 1080,
+    "h": 1080
+  },
+  {
+    "src": "images/nsw/sea-cliff-bridge.webp",
+    "categories": [
+      "nsw"
+    ],
+    "title": "Sea Cliff Bridge",
+    "w": 570,
+    "h": 768
+  },
+  {
+    "src": "images/nsw/seamans-hut.webp",
+    "categories": [
+      "nsw",
+      "favourites"
+    ],
+    "title": "Seaman's Hut",
+    "w": 1024,
+    "h": 342
+  },
+  {
+    "src": "images/nsw/snow-gum.webp",
+    "categories": [
+      "nsw"
+    ],
+    "title": "Snow Gum",
+    "w": 1024,
+    "h": 819
+  },
+  {
+    "src": "images/nsw/south-ramshead.webp",
+    "categories": [
+      "nsw"
+    ],
+    "title": "South Ramshead",
+    "w": 1500,
+    "h": 1071
   },
   {
     "src": "images/nsw/stockton-beach.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Stockton Beach"
+    "title": "Stockton Beach",
+    "w": 512,
+    "h": 768
   },
   {
     "src": "images/nsw/sugar-pine-forest.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Sugar Pine Forest"
+    "title": "Sugar Pine Forest",
+    "w": 1024,
+    "h": 1024
   },
   {
     "src": "images/nsw/sugar-pine-pano.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Sugar Pine Pano"
+    "title": "Sugar Pine Pano",
+    "w": 1024,
+    "h": 448
   },
   {
     "src": "images/nsw/sugar-pine-selfie.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Sugar Pine Selfie"
+    "title": "Sugar Pine Selfie",
+    "w": 1024,
+    "h": 512
   },
   {
     "src": "images/nsw/superman-barn.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Superman Barn"
+    "title": "Superman Barn",
+    "w": 1024,
+    "h": 493
   },
   {
     "src": "images/nsw/swamp-road.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Swamp Road"
+    "title": "Swamp Road",
+    "w": 1024,
+    "h": 576
   },
   {
     "src": "images/nsw/the-castle.webp",
     "categories": [
       "nsw"
     ],
-    "title": "The Castle"
+    "title": "The Castle",
+    "w": 721,
+    "h": 1080
   },
   {
     "src": "images/nsw/tnt-ramshead.webp",
@@ -255,196 +316,243 @@ var GALLERY_DATA = [
       "nsw",
       "favourites"
     ],
-    "title": "TNT Ramshead"
-  },
-  {
-    "src": "images/nsw/tnt-tor-tarn.webp",
-    "categories": [
-      "nsw"
-    ],
-    "title": "TNT Tor Tarn"
+    "title": "TNT Ramshead",
+    "w": 1024,
+    "h": 683
   },
   {
     "src": "images/nsw/tor.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Tor"
+    "title": "Tor",
+    "w": 499,
+    "h": 768
   },
   {
     "src": "images/nsw/western-faces-2.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Western Faces 2"
+    "title": "Western Faces 2",
+    "w": 1500,
+    "h": 1000
   },
   {
     "src": "images/nsw/western-faces-sunrise.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Western Faces Sunrise"
+    "title": "Western Faces Sunrise",
+    "w": 512,
+    "h": 768
   },
   {
     "src": "images/nsw/western-faces.webp",
     "categories": [
       "nsw"
     ],
-    "title": "Western Faces"
+    "title": "Western Faces",
+    "w": 1024,
+    "h": 682
   },
   {
     "src": "images/vic/california-redwood.webp",
     "categories": [
       "vic"
     ],
-    "title": "California Redwood"
+    "title": "California Redwood",
+    "w": 1024,
+    "h": 683
   },
   {
     "src": "images/vic/cat-bay.webp",
     "categories": [
       "vic"
     ],
-    "title": "Cat Bay"
+    "title": "Cat Bay",
+    "w": 1024,
+    "h": 576
   },
   {
     "src": "images/vic/cathedral-hump.webp",
     "categories": [
       "vic"
     ],
-    "title": "Cathedral Hump"
+    "title": "Cathedral Hump",
+    "w": 1080,
+    "h": 772
   },
   {
     "src": "images/vic/cathedral-rock.webp",
     "categories": [
       "vic"
     ],
-    "title": "Cathedral Rock"
+    "title": "Cathedral Rock",
+    "w": 1024,
+    "h": 448
   },
   {
     "src": "images/vic/craigs-hut.webp",
     "categories": [
       "vic"
     ],
-    "title": "Craigs Hut"
+    "title": "Craig's Hut",
+    "w": 1024,
+    "h": 361
   },
   {
     "src": "images/vic/gibson-steps.webp",
     "categories": [
       "vic"
     ],
-    "title": "Gibson Steps"
+    "title": "Gibson Steps",
+    "w": 513,
+    "h": 768
   },
   {
     "src": "images/vic/hopetoun-falls.webp",
     "categories": [
       "vic"
     ],
-    "title": "Hopetoun Falls"
+    "title": "Hopetoun Falls",
+    "w": 512,
+    "h": 768
   },
   {
     "src": "images/vic/little-waterloo-bay.webp",
     "categories": [
       "vic"
     ],
-    "title": "Little Waterloo Bay"
+    "title": "Little Waterloo Bay",
+    "w": 1024,
+    "h": 576
   },
   {
     "src": "images/vic/mt-buffalo-sunset-2.webp",
     "categories": [
       "vic"
     ],
-    "title": "Mt Buffalo Sunset 2"
+    "title": "Mt Buffalo Sunset 2",
+    "w": 512,
+    "h": 768
   },
   {
     "src": "images/vic/mt-buffalo-sunset.webp",
     "categories": [
       "vic"
     ],
-    "title": "Mt Buffalo Sunset"
+    "title": "Mt Buffalo Sunset",
+    "w": 1024,
+    "h": 448
   },
   {
     "src": "images/vic/mt-feathertop.webp",
     "categories": [
       "vic"
     ],
-    "title": "Mt Feathertop"
+    "title": "Mt Feathertop",
+    "w": 1080,
+    "h": 476
   },
   {
     "src": "images/vic/mt-oberon.webp",
     "categories": [
       "vic"
     ],
-    "title": "Mt Oberon"
+    "title": "Mt Oberon",
+    "w": 1024,
+    "h": 654
   },
   {
     "src": "images/vic/phillip-island.webp",
     "categories": [
       "vic"
     ],
-    "title": "Phillip Island"
+    "title": "Phillip Island",
+    "w": 1024,
+    "h": 448
   },
   {
     "src": "images/vic/pinnacles-moss.webp",
     "categories": [
       "vic"
     ],
-    "title": "Pinnacles Moss"
+    "title": "Pinnacles Moss",
+    "w": 482,
+    "h": 768
   },
   {
     "src": "images/vic/pinnacles-wide.webp",
     "categories": [
       "vic"
     ],
-    "title": "Pinnacles Wide"
+    "title": "Pinnacles Wide",
+    "w": 1024,
+    "h": 478
   },
   {
     "src": "images/vic/whisky-bay.webp",
     "categories": [
       "vic"
     ],
-    "title": "Whisky Bay"
+    "title": "Whisky Bay",
+    "w": 620,
+    "h": 768
   },
   {
     "src": "images/tas/barn-bluff.webp",
     "categories": [
       "tas"
     ],
-    "title": "Barn Bluff"
+    "title": "Barn Bluff",
+    "w": 514,
+    "h": 768
   },
   {
     "src": "images/tas/cape-raoul.webp",
     "categories": [
       "tas"
     ],
-    "title": "Cape Raoul"
+    "title": "Cape Raoul",
+    "w": 614,
+    "h": 768
   },
   {
     "src": "images/tas/lake-oberon-night.webp",
     "categories": [
       "tas"
     ],
-    "title": "Lake Oberon Night"
+    "title": "Lake Oberon Night",
+    "w": 512,
+    "h": 768
   },
   {
     "src": "images/tas/lake-oberon-sunrise.webp",
     "categories": [
       "tas"
     ],
-    "title": "Lake Oberon Sunrise"
+    "title": "Lake Oberon Sunrise",
+    "w": 512,
+    "h": 768
   },
   {
     "src": "images/tas/lots-wife-2.webp",
     "categories": [
       "tas"
     ],
-    "title": "Lots Wife 2"
+    "title": "Lot's Wife 2",
+    "w": 1024,
+    "h": 684
   },
   {
     "src": "images/tas/lots-wife.webp",
     "categories": [
       "tas"
     ],
-    "title": "Lots Wife"
+    "title": "Lot's Wife",
+    "w": 512,
+    "h": 768
   },
   {
     "src": "images/tas/mt-anne-glow.webp",
@@ -452,7 +560,9 @@ var GALLERY_DATA = [
       "tas",
       "favourites"
     ],
-    "title": "Mt Anne Glow"
+    "title": "Mt Anne Glow",
+    "w": 1024,
+    "h": 731
   },
   {
     "src": "images/tas/mt-anne-sunrise.webp",
@@ -460,49 +570,63 @@ var GALLERY_DATA = [
       "tas",
       "favourites"
     ],
-    "title": "Mt Anne Sunrise"
+    "title": "Mt Anne Sunrise",
+    "w": 513,
+    "h": 768
   },
   {
     "src": "images/tas/mt-sirius.webp",
     "categories": [
       "tas"
     ],
-    "title": "Mt Sirius"
+    "title": "Mt Sirius",
+    "w": 721,
+    "h": 1080
   },
   {
     "src": "images/tas/pool-of-memories.webp",
     "categories": [
       "tas"
     ],
-    "title": "Pool Of Memories"
+    "title": "Pool of Memories",
+    "w": 512,
+    "h": 768
   },
   {
     "src": "images/tas/scoparia-barn-bluff.webp",
     "categories": [
       "tas"
     ],
-    "title": "Scoparia Barn Bluff"
+    "title": "Scoparia Barn Bluff",
+    "w": 563,
+    "h": 768
   },
   {
     "src": "images/tas/sleepy-bay.webp",
     "categories": [
       "tas"
     ],
-    "title": "Sleepy Bay"
+    "title": "Sleepy Bay",
+    "w": 512,
+    "h": 768
   },
   {
     "src": "images/tas/square-lake-2.webp",
     "categories": [
       "tas"
     ],
-    "title": "Square Lake 2"
+    "title": "Square Lake 2",
+    "w": 512,
+    "h": 768
   },
   {
     "src": "images/tas/square-lake.webp",
     "categories": [
       "tas"
     ],
-    "title": "Square Lake"
+    "title": "Square Lake",
+    "w": 721,
+    "h": 1080
   },
   {
     "src": "images/tas/twisted-lakes-sunrise.webp",
@@ -510,77 +634,99 @@ var GALLERY_DATA = [
       "tas",
       "favourites"
     ],
-    "title": "Twisted Lakes Sunrise"
+    "title": "Twisted Lakes Sunrise",
+    "w": 630,
+    "h": 768
   },
   {
     "src": "images/tas/twisted-lakes-wide.webp",
     "categories": [
       "tas"
     ],
-    "title": "Twisted Lakes Wide"
+    "title": "Twisted Lakes Wide",
+    "w": 1024,
+    "h": 683
   },
   {
     "src": "images/tas/western-arthurs.webp",
     "categories": [
       "tas"
     ],
-    "title": "Western Arthurs"
+    "title": "Western Arthurs",
+    "w": 1024,
+    "h": 683
   },
   {
     "src": "images/nz/fiordland.webp",
     "categories": [
       "nz"
     ],
-    "title": "Fiordland"
+    "title": "Fiordland",
+    "w": 1024,
+    "h": 448
   },
   {
     "src": "images/nz/glenorchy-jetty.webp",
     "categories": [
       "nz"
     ],
-    "title": "Glenorchy Jetty"
+    "title": "Glenorchy Jetty",
+    "w": 1024,
+    "h": 692
   },
   {
     "src": "images/nz/good-shepherd.webp",
     "categories": [
       "nz"
     ],
-    "title": "Good Shepherd"
+    "title": "Good Shepherd",
+    "w": 432,
+    "h": 768
   },
   {
     "src": "images/nz/mt-cook.webp",
     "categories": [
       "nz"
     ],
-    "title": "Mt Cook"
+    "title": "Mt Cook",
+    "w": 1024,
+    "h": 448
   },
   {
     "src": "images/nz/queenstown.webp",
     "categories": [
       "nz"
     ],
-    "title": "Queenstown"
+    "title": "Queenstown",
+    "w": 1024,
+    "h": 447
   },
   {
     "src": "images/nz/routeburn.webp",
     "categories": [
       "nz"
     ],
-    "title": "Routeburn"
+    "title": "Routeburn",
+    "w": 1024,
+    "h": 482
   },
   {
     "src": "images/nz/roys-peak-wanaka.webp",
     "categories": [
       "nz"
     ],
-    "title": "Roys Peak Wanaka"
+    "title": "Roy's Peak Wanaka",
+    "w": 1024,
+    "h": 683
   },
   {
     "src": "images/nz/roys-peak.webp",
     "categories": [
       "nz"
     ],
-    "title": "Roys Peak"
+    "title": "Roy's Peak",
+    "w": 1024,
+    "h": 374
   },
   {
     "src": "images/nz/sefton-biv.webp",
@@ -588,133 +734,162 @@ var GALLERY_DATA = [
       "nz",
       "favourites"
     ],
-    "title": "Sefton Biv"
+    "title": "Sefton Bivouac",
+    "w": 1024,
+    "h": 658
   },
   {
     "src": "images/nz/sefton-bivvy-2.webp",
     "categories": [
       "nz"
     ],
-    "title": "Sefton Bivvy 2"
-  },
-  {
-    "src": "images/nz/sefton-bivvy.webp",
-    "categories": [
-      "nz"
-    ],
-    "title": "Sefton Bivvy"
+    "title": "Sefton Bivouac 2",
+    "w": 414,
+    "h": 768
   },
   {
     "src": "images/nz/sunrise-flight.webp",
     "categories": [
       "nz"
     ],
-    "title": "Sunrise Flight"
+    "title": "Sunrise Flight",
+    "w": 1024,
+    "h": 641
   },
   {
     "src": "images/nz/tongariro-crossing.webp",
     "categories": [
       "nz"
     ],
-    "title": "Tongariro Crossing"
+    "title": "Tongariro Crossing",
+    "w": 1024,
+    "h": 616
   },
   {
     "src": "images/nz/tongariro-np-2.webp",
     "categories": [
       "nz"
     ],
-    "title": "Tongariro Np 2"
+    "title": "Tongariro NP 2",
+    "w": 1024,
+    "h": 525
   },
   {
     "src": "images/nz/tongariro-np.webp",
     "categories": [
       "nz"
     ],
-    "title": "Tongariro Np"
+    "title": "Tongariro NP",
+    "w": 1024,
+    "h": 428
   },
   {
     "src": "images/nz/treble-cone.webp",
     "categories": [
       "nz"
     ],
-    "title": "Treble Cone"
+    "title": "Treble Cone",
+    "w": 1024,
+    "h": 654
   },
   {
     "src": "images/europe/aurora.webp",
     "categories": [
       "europe"
     ],
-    "title": "Aurora"
+    "title": "Aurora",
+    "w": 1080,
+    "h": 721
   },
   {
     "src": "images/europe/big-ben.webp",
     "categories": [
       "europe"
     ],
-    "title": "Big Ben"
+    "title": "Big Ben",
+    "w": 1080,
+    "h": 608
   },
   {
     "src": "images/europe/collins.webp",
     "categories": [
       "europe"
     ],
-    "title": "Collins"
+    "title": "Collins",
+    "w": 1080,
+    "h": 608
   },
   {
     "src": "images/europe/eiger.webp",
     "categories": [
       "europe"
     ],
-    "title": "Eiger"
+    "title": "Eiger",
+    "w": 1080,
+    "h": 721
   },
   {
     "src": "images/europe/eilean-donan-sunrise.webp",
     "categories": [
       "europe"
     ],
-    "title": "Eilean Donan Sunrise"
+    "title": "Eilean Donan Sunrise",
+    "w": 1080,
+    "h": 608
   },
   {
     "src": "images/europe/eilean-donan.webp",
     "categories": [
       "europe"
     ],
-    "title": "Eilean Donan"
+    "title": "Eilean Donan",
+    "w": 772,
+    "h": 1080
   },
   {
     "src": "images/europe/first-hut.webp",
     "categories": [
       "europe"
     ],
-    "title": "First Hut"
+    "title": "First Hut",
+    "w": 1080,
+    "h": 1460
   },
   {
     "src": "images/europe/glacier.webp",
     "categories": [
       "europe"
     ],
-    "title": "Glacier"
+    "title": "Glacier",
+    "w": 1080,
+    "h": 608
   },
   {
     "src": "images/europe/ice-beach.webp",
     "categories": [
       "europe"
     ],
-    "title": "Ice Beach"
+    "title": "Ice Beach",
+    "w": 864,
+    "h": 1080
   },
   {
     "src": "images/europe/ice-cave.webp",
     "categories": [
       "europe"
     ],
-    "title": "Ice Cave"
+    "title": "Ice Cave",
+    "w": 1350,
+    "h": 1080
   },
   {
     "src": "images/europe/iceland.webp",
     "categories": [
       "europe"
     ],
-    "title": "Iceland"
+    "title": "Iceland",
+    "w": 1080,
+    "h": 645
   },
   {
     "src": "images/europe/incalescent.webp",
@@ -722,21 +897,27 @@ var GALLERY_DATA = [
       "europe",
       "favourites"
     ],
-    "title": "Incalescent"
+    "title": "Incalescent",
+    "w": 721,
+    "h": 1080
   },
   {
     "src": "images/europe/jokulsarlon.webp",
     "categories": [
       "europe"
     ],
-    "title": "Jokulsarlon"
+    "title": "Jökulsárlón",
+    "w": 1080,
+    "h": 864
   },
   {
     "src": "images/europe/lucerne.webp",
     "categories": [
       "europe"
     ],
-    "title": "Lucerne"
+    "title": "Lucerne",
+    "w": 1080,
+    "h": 608
   },
   {
     "src": "images/europe/lusanna.webp",
@@ -744,146 +925,179 @@ var GALLERY_DATA = [
       "europe",
       "favourites"
     ],
-    "title": "Lusanna"
-  },
-  {
-    "src": "images/europe/matterhorn.webp",
-    "categories": [
-      "europe"
-    ],
-    "title": "Matterhorn"
-  },
-  {
-    "src": "images/europe/old-man-storr.webp",
-    "categories": [
-      "europe"
-    ],
-    "title": "Old Man Storr"
-  },
-  {
-    "src": "images/europe/quirang.webp",
-    "categories": [
-      "europe"
-    ],
-    "title": "Quirang"
-  },
-  {
-    "src": "images/europe/vestrahorn-2.webp",
-    "categories": [
-      "europe"
-    ],
-    "title": "Vestrahorn 2"
-  },
-  {
-    "src": "images/europe/vestrahorn.webp",
-    "categories": [
-      "europe"
-    ],
-    "title": "Vestrahorn"
-  },
-  {
-    "src": "images/europe/vik.webp",
-    "categories": [
-      "europe"
-    ],
-    "title": "Vik"
-  },
-  {
-    "src": "images/europe/wawel.webp",
-    "categories": [
-      "europe"
-    ],
-    "title": "Wawel"
-  },
-  {
-    "src": "images/europe/wegen.webp",
-    "categories": [
-      "europe"
-    ],
-    "title": "Wegen"
+    "title": "Lausanne",
+    "w": 1080,
+    "h": 641
   },
   {
     "src": "images/europe/wetterhorn-creek.webp",
     "categories": [
       "europe"
     ],
-    "title": "Wetterhorn Creek"
+    "title": "Wetterhorn Creek",
+    "w": 1080,
+    "h": 1482
+  },
+  {
+    "src": "images/europe/old-man-storr.webp",
+    "categories": [
+      "europe"
+    ],
+    "title": "Old Man of Storr",
+    "w": 1080,
+    "h": 608
+  },
+  {
+    "src": "images/europe/quirang.webp",
+    "categories": [
+      "europe"
+    ],
+    "title": "Quiraing",
+    "w": 1080,
+    "h": 721
+  },
+  {
+    "src": "images/europe/vestrahorn-2.webp",
+    "categories": [
+      "europe"
+    ],
+    "title": "Vestrahorn 2",
+    "w": 1080,
+    "h": 1618
+  },
+  {
+    "src": "images/europe/vestrahorn.webp",
+    "categories": [
+      "europe"
+    ],
+    "title": "Vestrahorn",
+    "w": 1080,
+    "h": 721
+  },
+  {
+    "src": "images/europe/vik.webp",
+    "categories": [
+      "europe"
+    ],
+    "title": "Vik",
+    "w": 1080,
+    "h": 1080
+  },
+  {
+    "src": "images/europe/wawel.webp",
+    "categories": [
+      "europe"
+    ],
+    "title": "Wawel",
+    "w": 1080,
+    "h": 608
+  },
+  {
+    "src": "images/europe/wegen.webp",
+    "categories": [
+      "europe"
+    ],
+    "title": "Wengen",
+    "w": 721,
+    "h": 1080
   },
   {
     "src": "images/other/broome.webp",
     "categories": [
       "other"
     ],
-    "title": "Broome"
+    "title": "Broome",
+    "w": 1024,
+    "h": 683
   },
   {
     "src": "images/other/bungle-bungle-2.webp",
     "categories": [
       "other"
     ],
-    "title": "Bungle Bungle 2"
+    "title": "Bungle Bungle 2",
+    "w": 1024,
+    "h": 675
   },
   {
     "src": "images/other/bungle-bungle-4.webp",
     "categories": [
       "other"
     ],
-    "title": "Bungle Bungle 4"
+    "title": "Bungle Bungle 4",
+    "w": 1024,
+    "h": 576
   },
   {
     "src": "images/other/bungle-bungle.webp",
     "categories": [
       "other"
     ],
-    "title": "Bungle Bungle"
+    "title": "Bungle Bungle",
+    "w": 490,
+    "h": 768
   },
   {
     "src": "images/other/cathedral-gorge.webp",
     "categories": [
       "other"
     ],
-    "title": "Cathedral Gorge"
+    "title": "Cathedral Gorge",
+    "w": 1024,
+    "h": 576
   },
   {
     "src": "images/other/kangaroo-island.webp",
     "categories": [
       "other"
     ],
-    "title": "Kangaroo Island"
+    "title": "Kangaroo Island",
+    "w": 1024,
+    "h": 385
   },
   {
     "src": "images/other/kookaburra.webp",
     "categories": [
       "other"
     ],
-    "title": "Kookaburra"
+    "title": "Kookaburra",
+    "w": 508,
+    "h": 768
   },
   {
     "src": "images/other/manning-gorge.webp",
     "categories": [
       "other"
     ],
-    "title": "Manning Gorge"
+    "title": "Manning Gorge",
+    "w": 1024,
+    "h": 576
   },
   {
     "src": "images/other/mornington-savanna.webp",
     "categories": [
       "other"
     ],
-    "title": "Mornington Savanna"
+    "title": "Mornington Savanna",
+    "w": 1024,
+    "h": 422
   },
   {
     "src": "images/other/mornington-tree.webp",
     "categories": [
       "other"
     ],
-    "title": "Mornington Tree"
+    "title": "Mornington Tree",
+    "w": 1024,
+    "h": 576
   },
   {
     "src": "images/other/pentecost-crossing.webp",
     "categories": [
       "other"
     ],
-    "title": "Pentecost Crossing"
+    "title": "Pentecost Crossing",
+    "w": 1024,
+    "h": 413
   }
 ];

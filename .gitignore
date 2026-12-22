@@ -5,3 +5,12 @@ images/site/Crispy Scapes Pricing Calculator.xlsx
 # Personal tax files — never publish
 Tax*.xlsx
 .~lock.*#
+
+# Claude working files — contain account details, never publish
+Claude outputs/
+
+# Any spreadsheet or office lock file anywhere in the repo
+*.xlsx
+*.xls
+*.csv
+~$*

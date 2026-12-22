@@ -12,14 +12,17 @@
   <meta name="keywords" content="landscape photography, fine art prints, Wollongong photographer, NSW landscape photographer, Australia landscape photography, Tasmania photography, New Zealand photography, alpine photography, nature prints" />
   <meta name="geo.region" content="AU-NSW" />
   <meta name="geo.placename" content="Wollongong" />
-  <link rel="canonical" href="https://www.crispyscapes.com/" />
+  <link rel="canonical" href="https://crispyscapes.com/" />
 
   <!-- Open Graph -->
   <meta property="og:title" content="Crispy Scapes | Landscape Photography by Chris Wiewiora" />
   <meta property="og:description" content="Fine art landscape photography from Australia's NSW South Coast and beyond. Prints available." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.crispyscapes.com/" />
-  <meta property="og:image" content="https://www.crispyscapes.com/images/site/crispy%20scapes.jpg" />
+  <meta property="og:url" content="https://crispyscapes.com/" />
+  <meta property="og:image" content="https://crispyscapes.com/images/site/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta property="og:image:alt" content="Cathedral Cave Sunrise — landscape photography by Chris Wiewiora" />
   <meta property="og:site_name" content="Crispy Scapes" />
   <meta property="og:locale" content="en_AU" />
@@ -31,8 +34,8 @@
     "@type": "ProfessionalService",
     "name": "Crispy Scapes",
     "description": "Fine art landscape photography by Chris Wiewiora, based in Wollongong, NSW. Prints available for purchase.",
-    "url": "https://www.crispyscapes.com",
-    "image": "https://www.crispyscapes.com/images/site/crispy%20scapes.jpg",
+    "url": "https://crispyscapes.com",
+    "image": "https://crispyscapes.com/images/site/og-image.jpg",
     "founder": {
       "@type": "Person",
       "name": "Chris Wiewiora"
@@ -45,7 +48,7 @@
     },
     "sameAs": [
       "https://www.instagram.com/crispy_scapes/",
-      "http://www.youtube.com/channel/UCAt33G6NOyTp7pJW9eZUW2Q",
+      "https://www.youtube.com/channel/UCAt33G6NOyTp7pJW9eZUW2Q",
       "https://www.facebook.com/Crispy.Scapes"
     ]
   }
@@ -161,6 +164,9 @@
     }
     .nav-links a:hover             { color: var(--white); }
     .nav-links a:hover::after      { width: 100%; }
+    .nav-links a.nav-prints        { color: var(--accent); }
+    .nav-links a.nav-prints:hover  { color: var(--white); }
+    .nav-drawer a.nav-prints       { color: var(--accent); }
 
     /* Hamburger */
     .hamburger {
@@ -235,7 +241,10 @@
       border: 0;
       pointer-events: none;
       max-width: none; /* contained by parent overflow:hidden */
+      opacity: 0;      /* poster shows until the video is playing and YouTube's controls have faded */
+      transition: opacity 1.2s ease;
     }
+    .hero-video iframe.ready { opacity: 1; }
 
     .hero-overlay {
       position: absolute;
@@ -249,12 +258,24 @@
     }
 
     .hero-content {
-      position: relative;
+      position: absolute;
+      left: 0; right: 0;
+      bottom: 7.5rem;
       z-index: 2;
       text-align: center;
       padding: 0 1.5rem;
       animation: heroFadeIn 1.4s ease both;
       animation-delay: 0.3s;
+    }
+    .hero-tagline {
+      font-family: var(--font-head);
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.85);
+      margin-bottom: 1.4rem;
+      text-shadow: 0 1px 12px rgba(0,0,0,0.6);
     }
     @keyframes heroFadeIn {
       from { opacity: 0; transform: translateY(24px); }
@@ -493,9 +514,10 @@
       justify-content: center;
       opacity: 0;
       pointer-events: none;
-      transition: opacity 0.3s ease;
+      visibility: hidden; /* keeps the hidden buttons out of keyboard/screen-reader reach */
+      transition: opacity 0.3s ease, visibility 0s linear 0.3s;
     }
-    #lightbox.open { opacity: 1; pointer-events: all; }
+    #lightbox.open { opacity: 1; pointer-events: all; visibility: visible; transition: opacity 0.3s ease; }
 
     .lb-inner {
       position: relative;
@@ -651,7 +673,7 @@
     .video-grid {
       display: grid;
       --row-h: calc((100vh - var(--nav-h) - clamp(3rem, 6.5vw, 5.5rem) - 4rem) / 2);
-      --title-h: 1.6rem;
+      --title-h: 1.925rem; /* measured: 0.7rem padding + 0.72rem text at 1.7 line-height = 31px */
       grid-template-rows: repeat(2, var(--row-h));
       grid-auto-flow: column;
       grid-auto-columns: calc((var(--row-h) - var(--title-h)) * 16 / 9);
@@ -742,7 +764,8 @@
       text-align: center;
     }
     @media (max-width: 768px) {
-      .video-grid { grid-template-rows: 1fr; grid-auto-columns: 75vw; }
+      .video-grid { grid-template-rows: auto; grid-auto-columns: 75vw; align-items: start; }
+      .video-wrapper { flex: none; aspect-ratio: 16 / 9; }
     }
 
     /* About */
@@ -985,10 +1008,8 @@
     .blog-card-thumb {
       width: 100%;
       height: 150px;
-      object-fit: contain;
+      object-fit: cover;
       display: block;
-      padding: 1.5rem;
-      box-sizing: border-box;
       background: rgba(255,255,255,0.03);
       transition: transform 0.55s ease, filter 0.55s ease;
       filter: brightness(0.88);
@@ -1024,6 +1045,12 @@
       line-height: 1.4;
     }
     .blog-card-text { font-size: 0.8rem; color: var(--muted); line-height: 1.7; }
+
+    /* Scroll float (set from JS as --float-y) combined with the hover lift */
+    .blog-card.reveal.visible,
+    .mag-card.reveal.visible        { transform: translateY(var(--float-y, 0px)); }
+    .blog-card.reveal.visible:hover,
+    .mag-card.reveal.visible:hover  { transform: translateY(calc(var(--float-y, 0px) - 4px)); }
 
     /* Footer */
     footer {
@@ -1090,6 +1117,17 @@
       .video-sticky-content::-webkit-scrollbar { display: none; }
       .hero-logo              { max-width: 320px; }
       .contact-grid           { grid-template-columns: 1fr; gap: 2rem; }
+      .filter-bar             { gap: 0.2rem 0; }
+      .filter-btn             { padding: 0.8rem 0.9rem; min-height: 44px; }
+      .hamburger              { padding: 12px 8px; margin-right: -8px; }
+      .hero-content           { bottom: 6.5rem; }
+    }
+    /* Visitors who ask their device for less motion get a still page */
+    @media (prefers-reduced-motion: reduce) {
+      html                    { scroll-behavior: auto; }
+      .reveal, .section-heading { opacity: 1; transform: none; transition: none; }
+      .section-rule           { transform: none; transition: none; }
+      .scroll-indicator, .hero-content { animation: none; }
     }
     @media (max-width: 480px) {
       .masonry-grid           { columns: 2 120px; }
@@ -1099,20 +1137,21 @@
       .lb-next                { right: 0.4rem; }
     }
   </style>
-  <script src="gallery-manifest.js?v=20260505045823"></script>
+  <script src="gallery-manifest.js?v=20261222235632"></script>
 </head>
 <body>
 
   <!-- NAVIGATION -->
   <nav id="navbar" role="navigation" aria-label="Main navigation">
-    <a href="#hero" class="nav-brand"><img src="Logo/CrispyScapes logo without text.png" alt="Crispy Scapes" /></a>
+    <a href="#hero" class="nav-brand"><img src="images/site/logo-nav.png" width="213" height="50" alt="Crispy Scapes" /></a>
     <ul class="nav-links">
       <li><a href="#hero">Home</a></li>
       <li><a href="#portfolio">Portfolio</a></li>
       <li><a href="#video">Video</a></li>
       <li><a href="#about">About</a></li>
-      <li><a href="#contact">Contact</a></li>
       <li><a href="#blog">Blog</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="prints.html" class="nav-prints">Prints</a></li>
     </ul>
     <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -1125,8 +1164,9 @@
     <a href="#portfolio" class="drawer-link">Portfolio</a>
     <a href="#video"     class="drawer-link">Video</a>
     <a href="#about"     class="drawer-link">About</a>
-    <a href="#contact"   class="drawer-link">Contact</a>
     <a href="#blog"      class="drawer-link">Blog</a>
+    <a href="#contact"   class="drawer-link">Contact</a>
+    <a href="prints.html" class="drawer-link nav-prints">Prints</a>
   </div>
 
   <!-- HERO -->
@@ -1134,6 +1174,13 @@
     <h1 class="sr-only">Landscape Photography by Chris Wiewiora — Wollongong, NSW | Fine Art Prints</h1>
     <div class="hero-video" id="heroVideoContainer"></div>
     <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tagline">Landscape Photography &middot; Fine Art Prints</p>
+      <div class="hero-cta">
+        <a href="#portfolio" class="btn"><span>View Portfolio</span></a>
+        <a href="prints.html" class="btn btn-accent"><span>Buy a Print</span></a>
+      </div>
+    </div>
     <div class="scroll-indicator" aria-hidden="true">
       <span>Scroll</span>
       <div class="scroll-arrow"></div>
@@ -1378,6 +1425,62 @@
     </div>
   </section>
 
+  <!-- BLOG -->
+  <section id="blog" aria-label="Blog">
+    <div class="section-inner">
+      <h2 class="section-heading reveal">Blog</h2>
+      <div class="section-rule reveal reveal-delay-1"></div>
+      <div class="blog-grid">
+
+        <a href="blog/ul-hiking.html" class="blog-card reveal reveal-delay-1">
+          <img class="blog-card-thumb" src="blog/images/thumbs/ul-hiking.webp" width="640" height="400" alt="Ultralight Hiking for Photographers" loading="lazy" />
+          <div class="blog-card-body">
+            <p class="blog-date">17 April 2016</p>
+            <h3 class="blog-card-title">Ultralight Hiking for Photographers Part 1</h3>
+            <p class="blog-card-text">Hiking and photography is the perfect combination, making it possible to get to remote and unique locations. Tips on getting your base weight under 10kg including camera gear.</p>
+          </div>
+        </a>
+
+        <a href="blog/16-35mm.html" class="blog-card reveal reveal-delay-2">
+          <img class="blog-card-thumb" src="blog/images/thumbs/16-35mm.webp" width="640" height="400" alt="Sony Vario-Tessar 16-35mm" loading="lazy" />
+          <div class="blog-card-body">
+            <p class="blog-date">27 June 2015</p>
+            <h3 class="blog-card-title">Sony Vario-Tessar T* FE 16-35mm f/4 ZA OSS</h3>
+            <p class="blog-card-text">A performance review of the Sony Zeiss 16-35mm f/4 FE &mdash; the only pre-production model in Australia. Corner sharpness, distortion, CA and more analysed in detail.</p>
+          </div>
+        </a>
+
+        <a href="blog/telemark-tour.html" class="blog-card reveal reveal-delay-3">
+          <img class="blog-card-thumb" src="blog/images/thumbs/telemark-tour.webp" width="640" height="400" alt="Telemark Tour Kosciuszko" loading="lazy" />
+          <div class="blog-card-body">
+            <p class="blog-date">1 August 2014</p>
+            <h3 class="blog-card-title">Telemark Tour &mdash; Kosciuszko National Park 2014</h3>
+            <p class="blog-card-text">Eight days exploring the beautiful and punishing Kosciuszko National Park in mid-winter &mdash; cornices, whiteouts, pemmican and the majestic Western Faces.</p>
+          </div>
+        </a>
+
+        <a href="blog/nz-escapade.html" class="blog-card reveal reveal-delay-1">
+          <img class="blog-card-thumb" src="blog/images/thumbs/nz-escapade.webp" width="640" height="400" alt="New Zealand Escapade" loading="lazy" />
+          <div class="blog-card-body">
+            <p class="blog-date">29 March 2014</p>
+            <h3 class="blog-card-title">New Zealand Escapade</h3>
+            <p class="blog-card-text">A summary of an adventure to the South Island of New Zealand &mdash; Queenstown, Wanaka, Fiordland, the Routeburn Track and camping at Sefton Bivouac.</p>
+          </div>
+        </a>
+
+        <a href="blog/a7r.html" class="blog-card reveal reveal-delay-2">
+          <img class="blog-card-thumb" src="blog/images/thumbs/a7r.webp" width="640" height="400" alt="Sony A7R Review" loading="lazy" />
+          <div class="blog-card-body">
+            <p class="blog-date">16 January 2014</p>
+            <h3 class="blog-card-title">Sony A7R Review</h3>
+            <p class="blog-card-text">An in-depth review of the Sony A7R &mdash; 36MP full-frame mirrorless, shutter vibration analysis, lens options and why it replaced a Nikon D800E for landscape photography.</p>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
   <!-- CONTACT -->
   <section id="contact" aria-label="Contact">
     <div class="section-inner">
@@ -1391,9 +1494,9 @@
             <!-- Disable captcha page -->
             <input type="hidden" name="_captcha" value="false">
             <input type="hidden" name="_subject" value="New message from crispyscapes.com">
-            <input type="text" name="name" placeholder="Name" required>
-            <input type="email" name="email" placeholder="Email" required>
-            <textarea name="message" placeholder="Message" required></textarea>
+            <input type="text" name="name" placeholder="Name" aria-label="Name" autocomplete="name" required>
+            <input type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="email" required>
+            <textarea name="message" placeholder="Message" aria-label="Message" required></textarea>
             <div class="contact-form-actions">
               <button type="submit" id="contactBtn">Send Message</button>
               <a href="prints.html" class="contact-prints-btn">Buy a Print</a>
@@ -1411,66 +1514,10 @@
           </div>
           <div class="social-links">
             <a href="https://www.instagram.com/crispy_scapes/" target="_blank" rel="noopener noreferrer" class="social-link">Instagram</a>
-            <a href="http://www.youtube.com/channel/UCAt33G6NOyTp7pJW9eZUW2Q" target="_blank" rel="noopener noreferrer" class="social-link">YouTube</a>
+            <a href="https://www.youtube.com/channel/UCAt33G6NOyTp7pJW9eZUW2Q" target="_blank" rel="noopener noreferrer" class="social-link">YouTube</a>
             <a href="https://www.facebook.com/Crispy.Scapes" target="_blank" rel="noopener noreferrer" class="social-link">Facebook</a>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- BLOG -->
-  <section id="blog" aria-label="Blog">
-    <div class="section-inner">
-      <h2 class="section-heading reveal">Blog</h2>
-      <div class="section-rule reveal reveal-delay-1"></div>
-      <div class="blog-grid">
-
-        <a href="blog/ul-hiking.html" class="blog-card reveal reveal-delay-1">
-          <img class="blog-card-thumb" src="blog/Logos/Hiking.png" alt="Ultralight Hiking for Photographers" loading="lazy" />
-          <div class="blog-card-body">
-            <p class="blog-date">17 April 2016</p>
-            <h3 class="blog-card-title">Ultralight Hiking for Photographers Part 1</h3>
-            <p class="blog-card-text">Hiking and photography is the perfect combination, making it possible to get to remote and unique locations. Tips on getting your base weight under 10kg including camera gear.</p>
-          </div>
-        </a>
-
-        <a href="blog/16-35mm.html" class="blog-card reveal reveal-delay-2">
-          <img class="blog-card-thumb" src="blog/Logos/Lens.png" alt="Sony Vario-Tessar 16-35mm" loading="lazy" />
-          <div class="blog-card-body">
-            <p class="blog-date">27 June 2015</p>
-            <h3 class="blog-card-title">Sony Vario-Tessar T* FE 16-35mm f/4 ZA OSS</h3>
-            <p class="blog-card-text">A performance review of the Sony Zeiss 16-35mm f/4 FE &mdash; the only pre-production model in Australia. Corner sharpness, distortion, CA and more analysed in detail.</p>
-          </div>
-        </a>
-
-        <a href="blog/telemark-tour.html" class="blog-card reveal reveal-delay-3">
-          <img class="blog-card-thumb" src="blog/Logos/Telemark skiing.png" alt="Telemark Tour Kosciuszko" loading="lazy" />
-          <div class="blog-card-body">
-            <p class="blog-date">1 August 2014</p>
-            <h3 class="blog-card-title">Telemark Tour &mdash; Kosciuszko National Park 2014</h3>
-            <p class="blog-card-text">Eight days exploring the beautiful and punishing Kosciuszko National Park in mid-winter &mdash; cornices, whiteouts, pemmican and the majestic Western Faces.</p>
-          </div>
-        </a>
-
-        <a href="blog/nz-escapade.html" class="blog-card reveal reveal-delay-1">
-          <img class="blog-card-thumb" src="blog/Logos/Mountains.png" alt="New Zealand Escapade" loading="lazy" />
-          <div class="blog-card-body">
-            <p class="blog-date">29 March 2014</p>
-            <h3 class="blog-card-title">New Zealand Escapade</h3>
-            <p class="blog-card-text">A summary of an adventure to the South Island of New Zealand &mdash; Queenstown, Wanaka, Fiordland, the Routeburn Track and camping at Sefton Bivouac.</p>
-          </div>
-        </a>
-
-        <a href="blog/a7r.html" class="blog-card reveal reveal-delay-2">
-          <img class="blog-card-thumb" src="blog/Logos/Camera.png" alt="Sony A7R Review" loading="lazy" />
-          <div class="blog-card-body">
-            <p class="blog-date">16 January 2014</p>
-            <h3 class="blog-card-title">Sony A7R Review</h3>
-            <p class="blog-card-text">An in-depth review of the Sony A7R &mdash; 36MP full-frame mirrorless, shutter vibration analysis, lens options and why it replaced a Nikon D800E for landscape photography.</p>
-          </div>
-        </a>
-
       </div>
     </div>
   </section>
@@ -1484,8 +1531,9 @@
       </div>
       <p class="footer-copy">&copy; 2026 Crispy Scapes. All rights reserved.</p>
       <div class="footer-social">
+        <a href="prints.html">Prints</a>
         <a href="https://www.instagram.com/crispy_scapes/"                        target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="http://www.youtube.com/channel/UCAt33G6NOyTp7pJW9eZUW2Q"         target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.youtube.com/channel/UCAt33G6NOyTp7pJW9eZUW2Q"         target="_blank" rel="noopener noreferrer">YouTube</a>
         <a href="https://www.facebook.com/Crispy.Scapes"                          target="_blank" rel="noopener noreferrer">Facebook</a>
       </div>
     </div>
@@ -1508,21 +1556,25 @@
         var cats     = item.categories.join(' ');
         var title    = item.title;
         var region   = item.categories.filter(function (c) { return c !== 'favourites'; })[0] || item.categories[0];
-        var catLabel = item.categories.includes('favourites')
-          ? 'Favourites &middot; ' + REGION_LABELS[region]
-          : REGION_LABELS[region] || region;
+        var isFav    = item.categories.indexOf('favourites') !== -1;
+        var regionName = REGION_LABELS[region] || region;
+        var catLabel = isFav ? 'Favourites &middot; ' + regionName : regionName;
+        var catText  = isFav ? 'Favourites \u00b7 ' + regionName : regionName;
 
         var div = document.createElement('div');
         div.className = 'gallery-item reveal' + DELAYS[i % 4];
         div.setAttribute('data-categories', cats);
         div.setAttribute('data-title', title);
         div.setAttribute('data-src', item.src);
+        div.setAttribute('data-label', catText);
         div.setAttribute('role', 'listitem');
         div.setAttribute('tabindex', '0');
         div.setAttribute('aria-label', title);
         var altText = title + ' — landscape photography by Chris Wiewiora' + (REGION_LABELS[region] ? ', ' + REGION_LABELS[region] : '');
         div.innerHTML =
-          '<img src="' + item.src + '" alt="' + altText + '" loading="lazy" draggable="false" />' +
+          '<img src="' + item.src + '" alt="' + altText + '"' +
+            (item.w && item.h ? ' width="' + item.w + '" height="' + item.h + '"' : '') +
+            ' loading="lazy" draggable="false" />' +
           '<div class="gallery-protect"></div>' +
           '<div class="gallery-overlay">' +
             '<span class="gallery-title">' + title + '</span>' +
@@ -1534,17 +1586,47 @@
 
     'use strict';
 
-    /* YouTube background video — only loads on a real server (not file://) */
+    /* YouTube background video.
+       The poster image shows first. The video only fades in once YouTube reports it is
+       actually playing and its title/controls overlay has had time to disappear, so
+       visitors never see the YouTube player chrome over the hero. */
     (function () {
-      if (window.location.protocol === 'file:') return; /* skip locally — fallback image shows instead */
+      if (window.location.protocol === 'file:') return; /* skip locally - poster shows instead */
+      var conn = navigator.connection || {};
+      var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (conn.saveData || reduceMotion) return; /* data-saver or reduced-motion visitors keep the poster */
 
       var container = document.getElementById('heroVideoContainer');
       var iframe = document.createElement('iframe');
-      iframe.src = 'https://www.youtube.com/embed/zOI-i0CGrLQ?autoplay=1&mute=1&loop=1&playlist=zOI-i0CGrLQ&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&disablekb=1&fs=0&iv_load_policy=3';
+      iframe.src = 'https://www.youtube-nocookie.com/embed/zOI-i0CGrLQ?autoplay=1&mute=1&loop=1&playlist=zOI-i0CGrLQ' +
+        '&controls=0&rel=0&modestbranding=1&playsinline=1&disablekb=1&fs=0&iv_load_policy=3' +
+        '&enablejsapi=1&origin=' + encodeURIComponent(window.location.origin);
       iframe.allow = 'autoplay; encrypted-media';
-      iframe.setAttribute('allowfullscreen', '');
-      iframe.setAttribute('loading', 'eager');
+      iframe.title = 'Crispy Scapes showreel';
+      iframe.setAttribute('tabindex', '-1');
+      iframe.setAttribute('aria-hidden', 'true');
       container.appendChild(iframe);
+
+      var revealed = false, tries = 0;
+      function listen() {
+        try { iframe.contentWindow.postMessage('{"event":"listening","id":"hero","channel":"widget"}', '*'); } catch (e) {}
+      }
+      iframe.addEventListener('load', function () {
+        listen();
+        var timer = setInterval(function () {
+          if (revealed || ++tries > 20) { clearInterval(timer); return; }
+          listen();
+        }, 500);
+      });
+      window.addEventListener('message', function (e) {
+        if (revealed || e.source !== iframe.contentWindow) return;
+        var data;
+        try { data = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch (err) { return; }
+        if (data && data.info && data.info.playerState === 1) { /* 1 = playing */
+          revealed = true;
+          setTimeout(function () { iframe.classList.add('ready'); }, 3500);
+        }
+      });
     })();
 
     /* Navbar scroll — transparent over hero, solid after */
@@ -1639,6 +1721,11 @@
 
       var visible = [];
       var idx     = 0;
+      var lastFocus = null;
+
+      /* Same right-click / drag protection as the grid */
+      lbImg.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+      lbImg.addEventListener('dragstart',   function (e) { e.preventDefault(); });
 
       function getVisible() {
         return Array.from(document.querySelectorAll('.gallery-item:not(.hidden)'));
@@ -1648,7 +1735,7 @@
         var item  = visible[i];
         var src   = item.getAttribute('data-src');
         var title = item.getAttribute('data-title');
-        var cats  = item.getAttribute('data-categories').replace(/ /g, ' · ').toUpperCase();
+        var cats  = item.getAttribute('data-label') || '';
 
         lbImg.classList.add('fading');
         var preload    = new Image();
@@ -1663,12 +1750,13 @@
         preload.src = src;
         idx = i;
         var printLink = document.getElementById('lbPrint');
-        if (printLink) printLink.href = 'prints.html?image=' + encodeURIComponent(title);
+        if (printLink) printLink.href = 'prints.html?image=' + encodeURIComponent(title) + '&src=' + encodeURIComponent(src);
       }
 
       function open(item) {
         visible = getVisible();
         idx     = visible.indexOf(item);
+        lastFocus = item;
         show(idx);
         lb.classList.add('open');
         document.body.style.overflow = 'hidden';
@@ -1678,6 +1766,7 @@
       function close() {
         lb.classList.remove('open');
         document.body.style.overflow = '';
+        if (lastFocus) { lastFocus.focus({ preventScroll: true }); lastFocus = null; }
       }
 
       function prev() { show((idx - 1 + visible.length) % visible.length); }
@@ -1725,121 +1814,91 @@
     })();
 
 
-    /* Horizontal scroll-linked video section */
+    /* All scroll-linked motion runs from ONE handler, at most once per screen frame.
+       (Previously eight separate handlers each re-measured the page on every scroll event.)
+       Decorative motion is skipped for visitors whose device asks for reduced motion. */
     (function () {
-      var outer = document.getElementById('videoScrollOuter');
-      var grid = document.getElementById('videoGrid');
-      if (!outer || !grid) return;
-      if (window.innerWidth <= 768) return; /* mobile uses native horizontal scroll */
+      var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+      var outer        = document.getElementById('videoScrollOuter');
+      var grid         = document.getElementById('videoGrid');
       var videoHeading = document.querySelector('.video-heading-wrap .section-heading');
-      window.addEventListener('scroll', function () {
-        var rect = outer.getBoundingClientRect();
+      var headings     = Array.prototype.filter.call(document.querySelectorAll('.section-heading'), function (h) { return !h.closest('#video'); });
+      var rules        = document.querySelectorAll('.section-rule');
+      var floatCards   = document.querySelectorAll('.blog-card, .mag-card');
+      var heroVideo    = document.querySelector('.hero-video');
+      var aboutImg     = document.querySelector('.about-hero-img');
 
-        /* Grid horizontal scroll */
-        if (rect.top <= 0 && rect.bottom >= window.innerHeight) {
-          var progress = -rect.top / (rect.height - window.innerHeight);
-          var maxShift = grid.scrollWidth - window.innerWidth + 100;
-          grid.style.transform = 'translateX(' + (-progress * maxShift) + 'px)';
-        } else if (rect.top > 0) {
-          grid.style.transform = 'translateX(0)';
+      function progressOf(rect, vh) { return (vh - rect.top) / (vh + rect.height); }
+      function inView(rect, vh)     { return rect.bottom > 0 && rect.top < vh; }
+
+      function update() {
+        var vh = window.innerHeight, vw = window.innerWidth;
+        var desktop = vw > 768;
+        var i, rect;
+
+        /* Video grid slides sideways as you scroll (desktop only - phones swipe it instead) */
+        if (outer && grid) {
+          if (desktop) {
+            var oRect = outer.getBoundingClientRect();
+            if (oRect.top <= 0 && oRect.bottom >= vh) {
+              var p = -oRect.top / (oRect.height - vh);
+              grid.style.transform = 'translateX(' + (-p * (grid.scrollWidth - vw + 100)) + 'px)';
+            } else if (oRect.top > 0) {
+              grid.style.transform = 'translateX(0)';
+            }
+            if (videoHeading && !reduceMotion) {
+              videoHeading.style.transform = 'translateX(' + ((progressOf(oRect, vh) - 0.5) * 400) + 'px)';
+            }
+          } else {
+            grid.style.transform = '';
+            if (videoHeading) videoHeading.style.transform = '';
+          }
         }
 
-        /* Heading parallax — same formula as other headings but using outer div rect
-           so it slides smoothly from approach through active scroll */
-        if (videoHeading) {
-          var hProgress = (window.innerHeight - rect.top) / (window.innerHeight + rect.height);
-          var hShift = (hProgress - 0.5) * 400;
-          videoHeading.style.transform = 'translateX(' + hShift + 'px)';
+        if (reduceMotion) return;
+
+        /* Section headings drift sideways - desktop only, on a phone they slid off the screen */
+        for (i = 0; i < headings.length; i++) {
+          if (!desktop) { headings[i].style.transform = ''; continue; }
+          rect = headings[i].getBoundingClientRect();
+          if (inView(rect, vh)) headings[i].style.transform = 'translateX(' + ((progressOf(rect, vh) - 0.5) * 250) + 'px)';
         }
-      }, { passive: true });
-    })();
 
-
-
-    /* Parallax — blog cards depth shift */
-    (function () {
-      var cards = document.querySelectorAll('.blog-card');
-      window.addEventListener('scroll', function () {
-        cards.forEach(function (card, i) {
-          var rect = card.getBoundingClientRect();
-          if (rect.bottom > 0 && rect.top < window.innerHeight) {
-            var progress = (window.innerHeight - rect.top) / (window.innerHeight + rect.height);
-            var shift = (progress - 0.5) * (10 + (i % 3) * 4);
-            card.style.transform = 'translateY(' + shift + 'px)';
-          }
-        });
-      }, { passive: true });
-    })();
-
-    /* Parallax — magazine cards staggered float */
-    (function () {
-      var mags = document.querySelectorAll('.mag-card');
-      window.addEventListener('scroll', function () {
-        mags.forEach(function (card, i) {
-          var rect = card.getBoundingClientRect();
-          if (rect.bottom > 0 && rect.top < window.innerHeight) {
-            var progress = (window.innerHeight - rect.top) / (window.innerHeight + rect.height);
-            var shift = (progress - 0.5) * (8 + (i % 3) * 5);
-            card.style.transform = 'translateY(' + shift + 'px)';
-          }
-        });
-      }, { passive: true });
-    })();
-
-    /* Parallax — section rules widen on scroll */
-    (function () {
-      var rules = document.querySelectorAll('.section-rule');
-      window.addEventListener('scroll', function () {
-        rules.forEach(function (rule) {
-          var rect = rule.getBoundingClientRect();
-          if (rect.bottom > 0 && rect.top < window.innerHeight) {
-            var progress = (window.innerHeight - rect.top) / (window.innerHeight + rect.height);
-            var w = Math.min(progress * 120, 80);
-            rule.style.width = w + 'px';
-          }
-        });
-      }, { passive: true });
-    })();
-
-    /* Headings shift horizontally on scroll (skip video section — it has its own scroll) */
-    (function () {
-      var headings = document.querySelectorAll('.section-heading');
-      window.addEventListener('scroll', function () {
-        headings.forEach(function (h) {
-          if (h.closest('#video')) return;
-          var rect = h.getBoundingClientRect();
-          if (rect.bottom > 0 && rect.top < window.innerHeight) {
-            var progress = (window.innerHeight - rect.top) / (window.innerHeight + rect.height);
-            var shift = (progress - 0.5) * 250;
-            h.style.transform = 'translateX(' + shift + 'px)';
-          }
-        });
-      }, { passive: true });
-    })();
-
-    /* Parallax — hero video scrolls slower */
-    (function () {
-      var heroVideo = document.querySelector('.hero-video');
-      if (!heroVideo) return;
-      window.addEventListener('scroll', function () {
-        if (window.scrollY < window.innerHeight) {
-          heroVideo.style.transform = 'translateY(' + (window.scrollY * 0.3) + 'px)';
+        /* Accent rules widen */
+        for (i = 0; i < rules.length; i++) {
+          rect = rules[i].getBoundingClientRect();
+          if (inView(rect, vh)) rules[i].style.width = Math.min(progressOf(rect, vh) * 120, 80) + 'px';
         }
-      }, { passive: true });
-    })();
 
-    /* Parallax — about hero image */
-    (function () {
-      var img = document.querySelector('.about-hero-img');
-      if (!img) return;
-      window.addEventListener('scroll', function () {
-        var rect = img.getBoundingClientRect();
-        if (rect.bottom > 0 && rect.top < window.innerHeight) {
-          var progress = (window.innerHeight - rect.top) / (window.innerHeight + rect.height);
-          img.style.transform = 'translateY(' + ((progress - 0.5) * 30) + 'px) scale(1.05)';
+        /* Blog and magazine cards float. Set as a CSS variable so the hover lift still works. */
+        for (i = 0; i < floatCards.length; i++) {
+          rect = floatCards[i].getBoundingClientRect();
+          if (inView(rect, vh)) {
+            var range = floatCards[i].classList.contains('mag-card') ? (8 + (i % 3) * 5) : (10 + (i % 3) * 4);
+            floatCards[i].style.setProperty('--float-y', ((progressOf(rect, vh) - 0.5) * range).toFixed(2) + 'px');
+          }
         }
-      }, { passive: true });
+
+        /* Hero video scrolls slower than the page */
+        if (heroVideo && window.scrollY < vh) heroVideo.style.transform = 'translateY(' + (window.scrollY * 0.3) + 'px)';
+
+        /* About photo */
+        if (aboutImg) {
+          rect = aboutImg.getBoundingClientRect();
+          if (inView(rect, vh)) aboutImg.style.transform = 'translateY(' + ((progressOf(rect, vh) - 0.5) * 30) + 'px) scale(1.05)';
+        }
+      }
+
+      var ticking = false;
+      function requestUpdate() {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(function () { ticking = false; update(); });
+      }
+      window.addEventListener('scroll', requestUpdate, { passive: true });
+      window.addEventListener('resize', requestUpdate);
+      update();
     })();
 
     /* Image protection */
@@ -1869,7 +1928,7 @@
         wrapper.addEventListener('click', function () {
           var id    = wrapper.getAttribute('data-id');
           var start = wrapper.getAttribute('data-start');
-          var src   = 'https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1';
+          var src   = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1';
           if (start) src += '&start=' + start;
           var iframe = document.createElement('iframe');
           iframe.src = src;

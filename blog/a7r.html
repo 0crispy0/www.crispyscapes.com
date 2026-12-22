@@ -9,12 +9,15 @@
   <title>Sony A7R Review — Landscape Photography | Crispy Scapes</title>
   <meta name="description" content="An in-depth review of the Sony A7R — 36MP full-frame mirrorless, shutter vibration analysis, lens options and why it replaced a Nikon D800E for landscape photography. By Chris Wiewiora." />
   <meta name="author" content="Chris Wiewiora" />
-  <link rel="canonical" href="https://www.crispyscapes.com/blog/a7r.html" />
+  <link rel="canonical" href="https://crispyscapes.com/blog/a7r.html" />
   <meta property="og:title" content="Sony A7R Review — Landscape Photography | Crispy Scapes" />
   <meta property="og:description" content="An in-depth review of the Sony A7R — 36MP full-frame mirrorless, shutter vibration and why it replaced a Nikon D800E for landscape photography." />
   <meta property="og:type" content="article" />
-  <meta property="og:url" content="https://www.crispyscapes.com/blog/a7r.html" />
-  <meta property="og:image" content="https://www.crispyscapes.com/images/site/crispy%20scapes.jpg" />
+  <meta property="og:url" content="https://crispyscapes.com/blog/a7r.html" />
+  <meta property="og:image" content="https://crispyscapes.com/images/site/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta property="og:site_name" content="Crispy Scapes" />
   <script type="application/ld+json">
   {
@@ -22,16 +25,16 @@
     "@type": "BlogPosting",
     "headline": "Sony A7R Review — Landscape Photography",
     "description": "An in-depth review of the Sony A7R for landscape photography.",
-    "url": "https://www.crispyscapes.com/blog/a7r.html",
+    "url": "https://crispyscapes.com/blog/a7r.html",
     "datePublished": "2014-01-16",
     "author": { "@type": "Person", "name": "Chris Wiewiora" },
-    "publisher": { "@type": "Organization", "name": "Crispy Scapes", "url": "https://www.crispyscapes.com" },
+    "publisher": { "@type": "Organization", "name": "Crispy Scapes", "url": "https://crispyscapes.com" },
     "breadcrumb": {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.crispyscapes.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.crispyscapes.com/#blog" },
-        { "@type": "ListItem", "position": 3, "name": "Sony A7R Review", "item": "https://www.crispyscapes.com/blog/a7r.html" }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://crispyscapes.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://crispyscapes.com/#blog" },
+        { "@type": "ListItem", "position": 3, "name": "Sony A7R Review", "item": "https://crispyscapes.com/blog/a7r.html" }
       ]
     }
   }
@@ -156,7 +159,7 @@
     .post-hero-bg {
       position: absolute;
       inset: 0;
-      background-image: url('https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1403676369917-MXBNW9V0TRJ4NLM5UMSH/image-asset.jpeg?format=1500w');
+      background-image: url('images/a7r/01.webp');
       background-size: cover;
       background-position: center;
       filter: brightness(0.5);
@@ -219,19 +222,26 @@
       .img-row { grid-template-columns: 1fr; }
       .img-row img { height: auto; }
     }
+    .nav-links a.nav-prints, .nav-drawer a.nav-prints { color: var(--accent); }
+    .nav-links a.nav-prints:hover { color: var(--white); }
+    .footer-links { display: flex; gap: 1.5rem; }
+    .footer-links a { font-family: var(--font-head); font-size: 0.65rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); transition: color var(--transition); }
+    .footer-links a:hover { color: var(--accent); }
+    @media (max-width: 768px) { .hamburger { padding: 12px 8px; margin-right: -8px; } }
   </style>
 </head>
 <body>
 
   <nav id="navbar" role="navigation" aria-label="Main navigation">
-    <a href="../index.html" class="nav-brand"><img src="../Logo/CrispyScapes logo without text.png" alt="Crispy Scapes" /></a>
+    <a href="../index.html" class="nav-brand"><img src="../images/site/logo-nav.png" width="213" height="50" alt="Crispy Scapes" /></a>
     <ul class="nav-links">
       <li><a href="../index.html">Home</a></li>
       <li><a href="../index.html#portfolio">Portfolio</a></li>
       <li><a href="../index.html#video">Video</a></li>
       <li><a href="../index.html#about">About</a></li>
-      <li><a href="../index.html#contact">Contact</a></li>
       <li><a href="../index.html#blog">Blog</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li><a href="../prints.html" class="nav-prints">Prints</a></li>
     </ul>
     <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -243,8 +253,9 @@
     <a href="../index.html#portfolio" class="drawer-link">Portfolio</a>
     <a href="../index.html#video"     class="drawer-link">Video</a>
     <a href="../index.html#about"     class="drawer-link">About</a>
-    <a href="../index.html#contact"   class="drawer-link">Contact</a>
     <a href="../index.html#blog"      class="drawer-link">Blog</a>
+    <a href="../index.html#contact"   class="drawer-link">Contact</a>
+    <a href="../prints.html"          class="drawer-link nav-prints">Prints</a>
   </div>
 
   <header class="post-hero">
@@ -273,7 +284,7 @@
       <li>Multi-Interface Shoe</li>
     </ul>
 
-    <img class="post-img" src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1389856963344-1IAH8UCRDGKWVTN6IGLM/A7R+with+Zeiss+24-70mm.jpg?format=1500w" alt="A7R with Zeiss 24-70mm" loading="lazy" />
+    <img class="post-img" src="images/a7r/02-a7r-with-zeiss-24-70mm.webp" alt="A7R with Zeiss 24-70mm" loading="lazy" />
 
     <h2>My Opinion</h2>
 
@@ -281,7 +292,7 @@
 
     <p>The EVF is great to use and being able to see the changes in exposure, as well as a level and live histogram overlay is very handy indeed. I also really like the look of the a7r, with a good balance between a retro and modern camera design.</p>
 
-    <img class="post-img" src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1389857184644-BYPQOJYL5Y90FAELGS15/sony_a7_back_2.jpg?format=1500w" alt="Sony A7R back" loading="lazy" />
+    <img class="post-img" src="images/a7r/03-sony-a7-back-2.webp" alt="Sony A7R back" loading="lazy" />
 
     <p>It has all the physical dials I want and plenty of custom buttons to allocate. It is very important to spend some time setting up all the custom and function buttons, as sony's menu is a bit cluttered and not organised very well. But luckily if the camera is setup right, it is possible to not need to access the menu.</p>
 
@@ -295,7 +306,7 @@
 
     <p>Not an A7R issue but the Metabones Mark III adapter has internal reflections, which is evident when using Canons TS-E lenses and fully shifting. Although there is a relatively easy solution to this by covering the internals of the metabones with adhesive black flock paper and this fixes the low contrast/flare on the outer edge of the frame. Update &mdash; The MkIV version has a larger opening and matte coating, which should mitigate this issue.</p>
 
-    <img class="post-img" src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1436321452757-CVUQF1DZBUNMD4E3IVW7/a7R+2.jpg?format=1500w" alt="Sony A7R" loading="lazy" />
+    <img class="post-img" src="images/a7r/04-a7r-2.webp" alt="Sony A7R" loading="lazy" />
 
     <p>It seems sony is using lossy compression, instead of providing a lossless option. Sony hasn't confirmed this and there is a lot of debate whether it actually affects IQ significantly, if not at all.</p>
 
@@ -308,15 +319,15 @@
     <p>When I go on a hike and want to reduce my gear weight, I use the Sony time lapse app when doing stacked star trails and an IR remote for single exposures or just the 2 second timer.</p>
 
     <div class="img-row">
-      <img src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1396271525821-0SPOLFT1PFGG203Y4PJ2/Selfie+2.jpg?format=1500w" alt="Selfie on location" loading="lazy" />
-      <img src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1396271525071-HJYWYQHSAKG2OTDMYGZ8/Top+of+Ben+Lomond.JPG?format=1500w" alt="Top of Ben Lomond" loading="lazy" />
+      <img src="images/a7r/05-selfie-2.webp" alt="Selfie on location" loading="lazy" />
+      <img src="images/a7r/06-top-of-ben-lomond.webp" alt="Top of Ben Lomond" loading="lazy" />
     </div>
 
     <h2>Shutter Induced Vibration in More Detail</h2>
 
     <p>Here are my results for shutter vibration on the A7R. I used a 24mm and 58mm lens (@ f4, ISO 100) and a 0.9 ND to vary the exposure. The two images on the left are taken with the 24mm, the furthest to the left is 1/40th sec and the second from the left is 1/320th sec. The two images on the right at taken with a 58mm. The image second from the right is taken at 1/50th sec and furthest to the right is 1/320th sec. These are all 100% crops, aligned with vertical tiles in photoshop. Shutter speeds outside of 1/20th &ndash; 1/125th sec are not affected by shutter vibration, as the vibration is dampened very quickly (around 1/40th sec).</p>
 
-    <img class="post-img" src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1436321500866-REUJC8L0PONWD1SPJOUV/A7R+BTS.jpg?format=1500w" alt="A7R behind the scenes" loading="lazy" />
+    <img class="post-img" src="images/a7r/07-a7r-bts.webp" alt="A7R behind the scenes" loading="lazy" />
 
     <p>As you can see there is negligible induced blur from vibrations with the 24mm lens, while the 58mm does show signs of softening from vibrations, it is still relatively minor, considering it is a 100% crop. If I was to test a focal length above 58mm, you would start to see more dramatic differences.</p>
 
@@ -328,15 +339,15 @@
 
     <p>If you use telephotos frequently, it might be a bit harder to accept the shutter vibration fault but just stay out of the 1/20th &ndash; 1/125th second death zone, add mass to the camera or consider getting the A7 instead which has an EFCS.</p>
 
-    <img class="post-img" src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1403831157741-YB5SIEDNBMAXBV3QDZ26/image-asset.jpeg?format=1500w" alt="Landscape shot with A7R" loading="lazy" />
+    <img class="post-img" src="images/a7r/08.webp" alt="Landscape shot with A7R" loading="lazy" />
 
     <h2>So Why Did I Sell My D800E?</h2>
 
     <p>So prior to owning the A7R I had a Nikon D800E. I was always intrigued with mirrorless cameras but I had no idea I would switch over so early on. As only until the alpha 7 range, there weren't any professional oriented cameras, specifically for landscape togs. When I first started hearing rumours about the Sony A7R I was very interested but wasn't planning on purchasing it as I was happy with my D800E. But a few weeks before it was released and more specs were released, I fell inlove with it haha. So I decided to make the switch earlier than I thought I would and I'm glad I did!</p>
 
     <div class="img-row">
-      <img src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1389861674434-AH6WLGOW9NALLOIL8KSK/A7R+vs+D800E.JPG?format=1500w" alt="A7R vs D800E size comparison" loading="lazy" />
-      <img src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1389861696214-DW8CYK2C29UV7IK2FI1P/A7R+vs+D800E+2.JPG?format=1500w" alt="A7R vs D800E comparison 2" loading="lazy" />
+      <img src="images/a7r/09-a7r-vs-d800e.webp" alt="A7R vs D800E size comparison" loading="lazy" />
+      <img src="images/a7r/10-a7r-vs-d800e-2.webp" alt="A7R vs D800E comparison 2" loading="lazy" />
     </div>
 
     <h3>The Main Reasons Why I Decided to Switch</h3>
@@ -345,7 +356,7 @@
 
     <p>I can use any lens I like with an adapter. This is possible due to the lack of a mirror (hence the name mirrorless) and the small flange distance (distance from the sensor to mount). This is a massive advantage, as sonys 36mp EXMOR sensor requires superb optics to make the most of it. The best option in my opinion for the D800e was the Zeiss 21mm which I owned but I sold that once I purchased the A7R and now I own the Canon 24mm TS-E. It is such a superb landscape lens. One massive advantage of a tilt shift is being able to shift the lens 12mm left and right and capture two exposures. Then I combine these images in photoshop and have a 16mm equiv. 62mp image.</p>
 
-    <img class="post-img" src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1410176371931-69WSXKU0IXNWJ9EF8AC1/image-asset.jpeg?format=1500w" alt="Landscape panorama with A7R" loading="lazy" />
+    <img class="post-img" src="images/a7r/11.webp" alt="Landscape panorama with A7R" loading="lazy" />
 
     <p>I really like the layout of the buttons and there are so many custom buttons to assign. Having an exposure compensation dial is super handy, as it's a setting I am constantly adjusting.</p>
 
@@ -357,7 +368,7 @@
 
     <p>There are applications on the camera! I just downloaded sony's timelapse app so I can do star trails and time-lapses. Sony is also releasing the API so other developers can make apps.</p>
 
-    <img class="post-img" src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1389867736861-17TBWVC9GYMR4T9QRVK8/Old+Setup.jpg?format=1500w" alt="Old gear setup" loading="lazy" />
+    <img class="post-img" src="images/a7r/12-old-setup.webp" alt="Old gear setup" loading="lazy" />
 
     <h2>My Setup</h2>
 
@@ -370,11 +381,11 @@
       <li>Rokinon 14mm f/2.8 (E-Mount)</li>
     </ul>
 
-    <img class="post-img" src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1389850845365-HB0Z594XSRAR8ZBOIGSQ/setup.jpg?format=1500w" alt="Current camera setup" loading="lazy" />
+    <img class="post-img" src="images/a7r/13-setup.webp" alt="Current camera setup" loading="lazy" />
 
     <div class="img-row">
-      <img src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1392285769072-SHRPTQIF7S6JMJUIT81O/New+Zealand+Photography+Gear.JPG?format=1500w" alt="Photography gear for New Zealand" loading="lazy" />
-      <img src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1403142154462-4JGEJPZ2931NBOA20D5E/image-asset.jpeg?format=1500w" alt="Landscape photography" loading="lazy" />
+      <img src="images/a7r/14-new-zealand-photography-gear.webp" alt="Photography gear for New Zealand" loading="lazy" />
+      <img src="images/a7r/15.webp" alt="Landscape photography" loading="lazy" />
     </div>
 
     <h2>Summary</h2>
@@ -382,8 +393,8 @@
     <p>Sony is really pushing the boundaries being the first to release such an affordable full frame mirrorless camera. Although for some shooters DSLRs are still prefered (for now) because of AF limitations but the A7R still benefits them, as it will push Nikon and Canon to release more competitive cameras. This is by no means a perfect camera but for a first gen FF mirrorless Sony's engineers did an awesome job squishing this beast into such a tiny body. As soon as you learn to live with the few faults, then you will love this camera.</p>
 
     <div class="img-row">
-      <img src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1435399386688-AOTOY6JQUTIQ26HH7A7R/a7R.jpg?format=1500w" alt="Sony A7R" loading="lazy" />
-      <img src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1435399390920-B0KFIBG2BSDMOMBJBR31/a7R+2.jpg?format=1500w" alt="Sony A7R angle 2" loading="lazy" />
+      <img src="images/a7r/16-a7r.webp" alt="Sony A7R" loading="lazy" />
+      <img src="images/a7r/17-a7r-2.webp" alt="Sony A7R angle 2" loading="lazy" />
     </div>
 
     <p>So overall it's an awesome camera and I am very happy with my switch.</p>
@@ -397,6 +408,7 @@
   <footer>
     <div class="footer-inner">
       <span class="footer-brand">Crispy Scapes</span>
+      <span class="footer-links"><a href="../index.html#portfolio">Portfolio</a><a href="../prints.html">Prints</a><a href="../index.html#contact">Contact</a></span>
       <span class="footer-copy">&copy; 2026 Crispy Scapes. All rights reserved. Photography by Chris Wiewiora.</span>
     </div>
   </footer>

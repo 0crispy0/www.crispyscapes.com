@@ -9,12 +9,15 @@
   <title>Ultralight Hiking for Photographers Part 1 | Crispy Scapes</title>
   <meta name="description" content="Tips and gear recommendations for getting your hiking base weight under 10kg while carrying camera gear. Advice from a landscape photographer who hikes to remote locations." />
   <meta name="author" content="Chris Wiewiora" />
-  <link rel="canonical" href="https://www.crispyscapes.com/blog/ul-hiking.html" />
+  <link rel="canonical" href="https://crispyscapes.com/blog/ul-hiking.html" />
   <meta property="og:title" content="Ultralight Hiking for Photographers Part 1 | Crispy Scapes" />
   <meta property="og:description" content="Tips and gear recommendations for getting your hiking base weight under 10kg while carrying camera gear." />
   <meta property="og:type" content="article" />
-  <meta property="og:url" content="https://www.crispyscapes.com/blog/ul-hiking.html" />
-  <meta property="og:image" content="https://www.crispyscapes.com/images/site/crispy%20scapes.jpg" />
+  <meta property="og:url" content="https://crispyscapes.com/blog/ul-hiking.html" />
+  <meta property="og:image" content="https://crispyscapes.com/images/site/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta property="og:site_name" content="Crispy Scapes" />
   <script type="application/ld+json">
   {
@@ -22,16 +25,16 @@
     "@type": "BlogPosting",
     "headline": "Ultralight Hiking for Photographers Part 1",
     "description": "Tips and gear recommendations for getting your hiking base weight under 10kg while carrying camera gear.",
-    "url": "https://www.crispyscapes.com/blog/ul-hiking.html",
+    "url": "https://crispyscapes.com/blog/ul-hiking.html",
     "datePublished": "2016-04-17",
     "author": { "@type": "Person", "name": "Chris Wiewiora" },
-    "publisher": { "@type": "Organization", "name": "Crispy Scapes", "url": "https://www.crispyscapes.com" },
+    "publisher": { "@type": "Organization", "name": "Crispy Scapes", "url": "https://crispyscapes.com" },
     "breadcrumb": {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.crispyscapes.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.crispyscapes.com/#blog" },
-        { "@type": "ListItem", "position": 3, "name": "Ultralight Hiking for Photographers Part 1", "item": "https://www.crispyscapes.com/blog/ul-hiking.html" }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://crispyscapes.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://crispyscapes.com/#blog" },
+        { "@type": "ListItem", "position": 3, "name": "Ultralight Hiking for Photographers Part 1", "item": "https://crispyscapes.com/blog/ul-hiking.html" }
       ]
     }
   }
@@ -178,7 +181,7 @@
     .post-hero-bg {
       position: absolute;
       inset: 0;
-      background-image: url('https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1460869759112-FP9Y1SOAXUZSRZI4MK8O/_DSC2135+copy.jpg?format=1500w');
+      background-image: url('images/ul-hiking/01-dsc2135-copy.webp');
       background-size: cover;
       background-position: center;
       filter: brightness(0.55);
@@ -326,20 +329,27 @@
       .hamburger  { display: flex; }
       .post-hero  { height: 55vh; }
     }
+    .nav-links a.nav-prints, .nav-drawer a.nav-prints { color: var(--accent); }
+    .nav-links a.nav-prints:hover { color: var(--white); }
+    .footer-links { display: flex; gap: 1.5rem; }
+    .footer-links a { font-family: var(--font-head); font-size: 0.65rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); transition: color var(--transition); }
+    .footer-links a:hover { color: var(--accent); }
+    @media (max-width: 768px) { .hamburger { padding: 12px 8px; margin-right: -8px; } }
   </style>
 </head>
 <body>
 
   <!-- NAVIGATION -->
   <nav id="navbar" role="navigation" aria-label="Main navigation">
-    <a href="../index.html" class="nav-brand"><img src="../Logo/CrispyScapes logo without text.png" alt="Crispy Scapes" /></a>
+    <a href="../index.html" class="nav-brand"><img src="../images/site/logo-nav.png" width="213" height="50" alt="Crispy Scapes" /></a>
     <ul class="nav-links">
       <li><a href="../index.html">Home</a></li>
       <li><a href="../index.html#portfolio">Portfolio</a></li>
       <li><a href="../index.html#video">Video</a></li>
       <li><a href="../index.html#about">About</a></li>
-      <li><a href="../index.html#contact">Contact</a></li>
       <li><a href="../index.html#blog">Blog</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li><a href="../prints.html" class="nav-prints">Prints</a></li>
     </ul>
     <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -352,8 +362,9 @@
     <a href="../index.html#portfolio" class="drawer-link">Portfolio</a>
     <a href="../index.html#video"     class="drawer-link">Video</a>
     <a href="../index.html#about"     class="drawer-link">About</a>
-    <a href="../index.html#contact"   class="drawer-link">Contact</a>
     <a href="../index.html#blog"      class="drawer-link">Blog</a>
+    <a href="../index.html#contact"   class="drawer-link">Contact</a>
+    <a href="../prints.html"          class="drawer-link nav-prints">Prints</a>
   </div>
 
   <!-- HERO -->
@@ -373,7 +384,7 @@
 
     <p>Of course there is nothing wrong with carrying 20kg+ loads, people have done it for years but lightening your load will allow you to trek further and on more tricky terrain, as well as conserving your energy for when you get to your campsite and need to go out and capture images. You don't need to be a sherpa!</p>
 
-    <img class="post-img" src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1472270795858-U5HUG83W0JTQQU5RJW8K/Capture.PNG?format=1500w" alt="Gear list spreadsheet" loading="lazy" />
+    <img class="post-img" src="images/ul-hiking/02-capture.webp" alt="Gear list spreadsheet" loading="lazy" />
 
     <h2>Climate</h2>
 
@@ -381,7 +392,7 @@
 
     <p>I like to split my gear into two lists; summer (three season) and winter (four season). Then I slightly customise each for specific trips. Below is my gear list broken down into these two categories, as well as my excel doc you can use as a template. It's very handy to have a gear breakdown like this to easily see what items are adding the most to your pack weight and knowing your pack weight prior to a trip.</p>
 
-    <img class="post-img" src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1472270795860-CSQB48MP3AQ5C4EWLX97/2.PNG?format=1500w" alt="Gear list breakdown" loading="lazy" />
+    <img class="post-img" src="images/ul-hiking/03-2.webp" alt="Gear list breakdown" loading="lazy" />
 
     <h2>Material Tech</h2>
 
@@ -399,7 +410,7 @@
     <h3>950+ Down</h3>
     <p>950+ goose down has only recently arose and will provide the best warmth for the weight on the market. The higher the loft value, the more insulation it will provide for the same weight.</p>
 
-    <img class="post-img" src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1460870209545-OEHM8Q1ULZA7KQRPT75T/Big+Agnus.jpg?format=1500w" alt="Big Agnes tent" loading="lazy" />
+    <img class="post-img" src="images/ul-hiking/04-big-agnus.webp" alt="Big Agnes tent" loading="lazy" />
 
     <h2>Big Three</h2>
 
@@ -419,7 +430,7 @@
       <li><strong>Lightest:</strong> Hyperlite Mountain Gear Ultamid 2 (4 Season) / Zpacks Duplex (3 Season)</li>
     </ul>
 
-    <img class="post-img" src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1460869759112-FP9Y1SOAXUZSRZI4MK8O/_DSC2135+copy.jpg?format=1500w" alt="Camp in the alpine" loading="lazy" />
+    <img class="post-img" src="images/ul-hiking/01-dsc2135-copy.webp" alt="Camp in the alpine" loading="lazy" />
 
     <h3>Backpack</h3>
 
@@ -435,7 +446,7 @@
       <li><strong>Lightest:</strong> Zpacks Arc Blast (16kg Max Load)</li>
     </ul>
 
-    <img class="post-img" src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1460877280221-02YAYL6IDD9JADK5IY9O/_DSC9682+copy+4.jpg?format=1500w" alt="Hiking with camera pack" loading="lazy" />
+    <img class="post-img" src="images/ul-hiking/05-dsc9682-copy-4.webp" alt="Hiking with camera pack" loading="lazy" />
 
     <h3>Sleeping System</h3>
 
@@ -445,8 +456,8 @@
 
     <p>The new style of sleeping bag is the quilt, with a very versatile design, some allowing you to unzip them flat and a significant weight reduction. The main weight reduction is from eliminating the hood and not fully wrapping the down around you. In my opinion easily the best and most popular mattress is the Thermarest Neo Air Xlite for 3 season use and Xtherm for 4 season use.</p>
 
-    <img class="post-img" src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1460876116149-9WJCQX2DLCQ41J8WWWQL/Sleep+System.jpg?format=1500w" alt="Sleeping system laid out" loading="lazy" />
-    <img class="post-img" src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1460876124903-MDQAL34DS2BATHPEY4C7/DSC07896+copy.jpg?format=1500w" alt="Camp setup" loading="lazy" />
+    <img class="post-img" src="images/ul-hiking/06-sleep-system.webp" alt="Sleeping system laid out" loading="lazy" />
+    <img class="post-img" src="images/ul-hiking/07-dsc07896-copy.webp" alt="Camp setup" loading="lazy" />
 
     <ul>
       <li><strong>Summer Bags:</strong> Enlightened Revelation 30, Katabatic Gear Palisade 30, Zpacks 30 &amp; Feathered Friends Flicker UL Quilt 30</li>
@@ -467,6 +478,7 @@
   <footer>
     <div class="footer-inner">
       <div class="footer-brand">Crispy Scapes</div>
+      <span class="footer-links"><a href="../index.html#portfolio">Portfolio</a><a href="../prints.html">Prints</a><a href="../index.html#contact">Contact</a></span>
       <p class="footer-copy">&copy; 2026 Crispy Scapes. All rights reserved.</p>
     </div>
   </footer>

@@ -1,37 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.crispyscapes.com/</loc>
+    <loc>https://crispyscapes.com/</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.crispyscapes.com/prints.html</loc>
+    <loc>https://crispyscapes.com/prints.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.crispyscapes.com/blog/ul-hiking.html</loc>
+    <loc>https://crispyscapes.com/blog/ul-hiking.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.crispyscapes.com/blog/16-35mm.html</loc>
+    <loc>https://crispyscapes.com/blog/16-35mm.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.crispyscapes.com/blog/telemark-tour.html</loc>
+    <loc>https://crispyscapes.com/blog/telemark-tour.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.crispyscapes.com/blog/nz-escapade.html</loc>
+    <loc>https://crispyscapes.com/blog/nz-escapade.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.crispyscapes.com/blog/a7r.html</loc>
+    <loc>https://crispyscapes.com/blog/a7r.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>

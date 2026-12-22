@@ -9,12 +9,15 @@
   <title>Sony Vario-Tessar T* FE 16-35mm f/4 ZA OSS Review | Crispy Scapes</title>
   <meta name="description" content="A detailed lens performance review of the Sony Zeiss 16-35mm f/4 FE — the only pre-production model in Australia. Corner sharpness, distortion, CA and more analysed for landscape photography." />
   <meta name="author" content="Chris Wiewiora" />
-  <link rel="canonical" href="https://www.crispyscapes.com/blog/16-35mm.html" />
+  <link rel="canonical" href="https://crispyscapes.com/blog/16-35mm.html" />
   <meta property="og:title" content="Sony Vario-Tessar T* FE 16-35mm f/4 ZA OSS Review | Crispy Scapes" />
   <meta property="og:description" content="A detailed lens performance review of the Sony Zeiss 16-35mm f/4 FE — the only pre-production model in Australia." />
   <meta property="og:type" content="article" />
-  <meta property="og:url" content="https://www.crispyscapes.com/blog/16-35mm.html" />
-  <meta property="og:image" content="https://www.crispyscapes.com/images/site/crispy%20scapes.jpg" />
+  <meta property="og:url" content="https://crispyscapes.com/blog/16-35mm.html" />
+  <meta property="og:image" content="https://crispyscapes.com/images/site/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta property="og:site_name" content="Crispy Scapes" />
   <script type="application/ld+json">
   {
@@ -22,16 +25,16 @@
     "@type": "BlogPosting",
     "headline": "Sony Vario-Tessar T* FE 16-35mm f/4 ZA OSS Review",
     "description": "A detailed lens performance review of the Sony Zeiss 16-35mm f/4 FE — the only pre-production model in Australia.",
-    "url": "https://www.crispyscapes.com/blog/16-35mm.html",
+    "url": "https://crispyscapes.com/blog/16-35mm.html",
     "datePublished": "2015-06-27",
     "author": { "@type": "Person", "name": "Chris Wiewiora" },
-    "publisher": { "@type": "Organization", "name": "Crispy Scapes", "url": "https://www.crispyscapes.com" },
+    "publisher": { "@type": "Organization", "name": "Crispy Scapes", "url": "https://crispyscapes.com" },
     "breadcrumb": {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.crispyscapes.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.crispyscapes.com/#blog" },
-        { "@type": "ListItem", "position": 3, "name": "Sony Vario-Tessar T* FE 16-35mm f/4 ZA OSS Review", "item": "https://www.crispyscapes.com/blog/16-35mm.html" }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://crispyscapes.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://crispyscapes.com/#blog" },
+        { "@type": "ListItem", "position": 3, "name": "Sony Vario-Tessar T* FE 16-35mm f/4 ZA OSS Review", "item": "https://crispyscapes.com/blog/16-35mm.html" }
       ]
     }
   }
@@ -156,7 +159,7 @@
     .post-hero-bg {
       position: absolute;
       inset: 0;
-      background-image: url('https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1435397530749-PYHZIRXWUT05QLG2X0HT/image-asset.jpeg?format=1500w');
+      background-image: url('images/16-35mm/01.webp');
       background-size: cover;
       background-position: center;
       filter: brightness(0.5);
@@ -219,19 +222,26 @@
       .img-row { grid-template-columns: 1fr; }
       .img-row img { height: auto; }
     }
+    .nav-links a.nav-prints, .nav-drawer a.nav-prints { color: var(--accent); }
+    .nav-links a.nav-prints:hover { color: var(--white); }
+    .footer-links { display: flex; gap: 1.5rem; }
+    .footer-links a { font-family: var(--font-head); font-size: 0.65rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); transition: color var(--transition); }
+    .footer-links a:hover { color: var(--accent); }
+    @media (max-width: 768px) { .hamburger { padding: 12px 8px; margin-right: -8px; } }
   </style>
 </head>
 <body>
 
   <nav id="navbar" role="navigation" aria-label="Main navigation">
-    <a href="../index.html" class="nav-brand"><img src="../Logo/CrispyScapes logo without text.png" alt="Crispy Scapes" /></a>
+    <a href="../index.html" class="nav-brand"><img src="../images/site/logo-nav.png" width="213" height="50" alt="Crispy Scapes" /></a>
     <ul class="nav-links">
       <li><a href="../index.html">Home</a></li>
       <li><a href="../index.html#portfolio">Portfolio</a></li>
       <li><a href="../index.html#video">Video</a></li>
       <li><a href="../index.html#about">About</a></li>
-      <li><a href="../index.html#contact">Contact</a></li>
       <li><a href="../index.html#blog">Blog</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li><a href="../prints.html" class="nav-prints">Prints</a></li>
     </ul>
     <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -243,8 +253,9 @@
     <a href="../index.html#portfolio" class="drawer-link">Portfolio</a>
     <a href="../index.html#video"     class="drawer-link">Video</a>
     <a href="../index.html#about"     class="drawer-link">About</a>
-    <a href="../index.html#contact"   class="drawer-link">Contact</a>
     <a href="../index.html#blog"      class="drawer-link">Blog</a>
+    <a href="../index.html#contact"   class="drawer-link">Contact</a>
+    <a href="../prints.html"          class="drawer-link nav-prints">Prints</a>
   </div>
 
   <header class="post-hero">
@@ -264,7 +275,7 @@
       <p>"Focus Sponsor Sony Australia lent the Focus group the only pre-production model of the Sony Zeiss 16-35mm f/4 FE in Australia. Images with this lens were captured by John Armytage using his A7R and the raw files were sent to gear nerd Chris Wiewiora for analysis. This is what Chris found from his lens performance review."</p>
     </blockquote>
 
-    <img class="post-img" src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1435397530749-PYHZIRXWUT05QLG2X0HT/image-asset.jpeg?format=1500w" alt="Sony 16-35mm f/4 FE lens" loading="lazy" />
+    <img class="post-img" src="images/16-35mm/01.webp" alt="Sony 16-35mm f/4 FE lens" loading="lazy" />
 
     <p>John Armytage asked me to review the unreleased Sony/Zeiss (Zony) 16-35mm f/4 FE that he has been using. Although it is tricky to make a proper assessment from just viewing a few brick wall RAW files, I can get a general idea of its performance.</p>
 
@@ -276,7 +287,7 @@
 
     <p>Now compared to the Canon 16-35mm f/4 which is a superb lens, it's much harder to evaluate, as they are so similar. From the full res images I have seen taken with the Canon @ 16mm on the A7R, the Sony looks on par if not better. I haven't seen any images taken at other focal lengths, so I can't make that judgment but they have similar IQ characteristics throughout the focal range.</p>
 
-    <img class="post-img" src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1435399332355-S3LVITS520MYNX38RA2H/image-asset.jpeg?format=1500w" alt="Lens comparison test" loading="lazy" />
+    <img class="post-img" src="images/16-35mm/02.webp" alt="Lens comparison test" loading="lazy" />
 
     <h2>Distortion, CA and Vignetting</h2>
 
@@ -287,23 +298,23 @@
     <p>Here are some 100% crops with no sharpening applied except for ACR standard (25).</p>
 
     <div class="img-row">
-      <img src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1435409252761-4RBCTKRV9IVLNDWBFN81/1.jpg?format=1500w" alt="Crop test 1" loading="lazy" />
-      <img src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1435409252947-LRRZV15729WDKZALSJST/2.jpg?format=1500w" alt="Crop test 2" loading="lazy" />
-      <img src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1435409256652-GQL1NOG72AFV70AJQVG2/3.jpg?format=1500w" alt="Crop test 3" loading="lazy" />
+      <img src="images/16-35mm/03-1.webp" alt="Crop test 1" loading="lazy" />
+      <img src="images/16-35mm/04-2.webp" alt="Crop test 2" loading="lazy" />
+      <img src="images/16-35mm/05-3.webp" alt="Crop test 3" loading="lazy" />
     </div>
 
     <p>Thank you Sony Australia for lending the focus group the only pre-production lens in Australia for testing.</p>
 
-    <img class="post-img" src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1435397046801-SFINX60P62YD7DZN5MG8/image-asset.jpeg?format=1500w" alt="Sun star test at f/22" loading="lazy" />
+    <img class="post-img" src="images/16-35mm/06.webp" alt="Sun star test at f/22" loading="lazy" />
 
     <h2>First Impressions</h2>
 
     <p>Shortly after writing the review, I ordered my own copy and it arrived today. My first physical impression of the lens is how light and compact it is. It nearly feels like the lens is hollow but most of all how well built it is. The all metal body including focus and zoom ring blends perfectly with the A7 range of cameras but also increases the durability of the lens. I'm also impressed with the nice resistance in the focus run but especially the zoom ring. Hopefully this means the lens has quality seals for when the front element extends when zooming out towards 16mm.</p>
 
     <div class="img-row">
-      <img src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1435398117351-AKEKPYIKTAUMX7NT3KOC/mobile01-7bd0e5708a11eb7c2d7a51bd7d7d6c4a.jpg?format=1500w" alt="Lens comparison 1" loading="lazy" />
-      <img src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1435398183600-QQ1HRI4FT3NVN45RXXQ1/38842eacf7073e92911c0c25b61e2244.jpg?format=1500w" alt="Lens comparison 2" loading="lazy" />
-      <img src="https://images.squarespace-cdn.com/content/v1/52a27580e4b053f7651f29ec/1435398184077-RP33LGVRDVL72B4LMOWG/zeiss_vs_canon_zpsf7954357.jpg?format=1500w" alt="Zeiss vs Canon comparison" loading="lazy" />
+      <img src="images/16-35mm/07.webp" alt="Lens comparison 1" loading="lazy" />
+      <img src="images/16-35mm/08.webp" alt="Lens comparison 2" loading="lazy" />
+      <img src="images/16-35mm/09-zeiss-vs-canon-zpsf7954357.webp" alt="Zeiss vs Canon comparison" loading="lazy" />
     </div>
 
     <p>Chris Wiewióra is an amateur landscape photographer, gear guru, and was Focus Rookie of the Year in 2012. Based in Kiama, NSW.</p>
@@ -317,6 +328,7 @@
   <footer>
     <div class="footer-inner">
       <div class="footer-brand">Crispy Scapes</div>
+      <span class="footer-links"><a href="../index.html#portfolio">Portfolio</a><a href="../prints.html">Prints</a><a href="../index.html#contact">Contact</a></span>
       <p class="footer-copy">&copy; 2026 Crispy Scapes. All rights reserved.</p>
     </div>
   </footer>

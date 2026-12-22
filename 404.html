@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Page not found | Crispy Scapes</title>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Roboto:wght@300&display=swap" rel="stylesheet" />
+  <style>
+    /* This page can be shown at any address, so every link and image uses a path starting with "/" */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+      color: #cccccc;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 300;
+      line-height: 1.7;
+      background: #0a0a0a url('/images/site/showreel-poster.webp') center / cover no-repeat;
+      position: relative;
+    }
+    body::before { content: ''; position: absolute; inset: 0; background: rgba(0,0,0,0.72); }
+    main { position: relative; max-width: 560px; }
+    .logo { height: 60px; width: auto; margin: 0 auto 3rem; display: block; }
+    .code {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(4rem, 14vw, 7rem);
+      font-weight: 700;
+      line-height: 1;
+      color: #c8a96e;
+    }
+    h1 { font-family: 'Poppins', sans-serif; font-size: 1.3rem; font-weight: 500; color: #ffffff; margin: 1rem 0 0.75rem; }
+    p { margin-bottom: 2.2rem; }
+    .links { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .links a {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 0.85rem 2rem;
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #ffffff;
+      transition: background 0.35s ease, color 0.35s ease, border-color 0.35s ease;
+    }
+    .links a:hover { background: #ffffff; color: #0a0a0a; border-color: #ffffff; }
+    .links a.accent { background: #c8a96e; border-color: #c8a96e; color: #0a0a0a; }
+    .links a.accent:hover { background: #a07840; border-color: #a07840; }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="/"><img class="logo" src="/images/site/logo-nav.png" width="256" height="60" alt="Crispy Scapes" /></a>
+    <div class="code">404</div>
+    <h1>This trail doesn't lead anywhere</h1>
+    <p>The page you were looking for has moved or never existed. The photos are still where you left them.</p>
+    <div class="links">
+      <a href="/#portfolio">View Portfolio</a>
+      <a href="/prints.html" class="accent">Buy a Print</a>
+    </div>
+  </main>
+</body>
+</html>
