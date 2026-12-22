@@ -127,6 +127,12 @@
     .price-main { font-family: var(--font-head); font-size: 1.4rem; font-weight: 600; color: var(--accent); }
     .price-note { font-size: 0.78rem; color: var(--muted); margin-top: 0.25rem; }
 
+    .print-note p + p { margin-top: 0.8rem; }
+    .print-note strong { color: var(--light); font-weight: 500; }
+    .form-hint { font-size: 0.78rem; color: var(--muted); line-height: 1.6; }
+    .ship-hint { display: none; padding: 0.8rem 1rem; border-left: 2px solid var(--accent); background: rgba(200,169,110,0.04); }
+    .ship-hint.visible { display: block; }
+
     .conditional-group { display: none; }
     .conditional-group.visible { display: flex; flex-direction: column; gap: 0.5rem; }
 
@@ -198,7 +204,8 @@
     </p>
 
     <div class="print-note">
-      Prices shown are indicative and exclude postage. Submit an enquiry and I&rsquo;ll get back to you with a confirmed quote including shipping, usually within 24&ndash;48 hours.
+      <p>Prices shown are indicative and exclude postage. Submit an enquiry and I&rsquo;ll get back to you with a confirmed quote including shipping, usually within 24&ndash;48 hours.</p>
+      <p><strong>Shipping framed prints:</strong> outside the Illawarra / Sydney region, I recommend ordering the print unframed and having it framed locally. Freight on framed pieces is rarely economical for the buyer.</p>
     </div>
 
     <div class="mockup-grid">
@@ -222,7 +229,7 @@
       </div>
     </div>
 
-    <form class="print-form" id="printForm" action="https://formsubmit.co/crispyscapes@outlook.com" method="POST">
+    <form class="print-form" id="printForm" action="https://formsubmit.co/c9c1db4e39604a718538b0a915d1702b" method="POST">
       <input type="text" name="_honey" style="display:none">
       <input type="hidden" name="_captcha" value="false">
       <input type="hidden" name="_subject" value="Print Enquiry — crispyscapes.com">
@@ -405,6 +412,7 @@
         <select id="sizeSelect" name="size_display">
           <option value="">&#8212; Select a size &#8212;</option>
         </select>
+        <p class="form-hint">Sizes vary with the option chosen above. Need something smaller or in between? Choose Custom Size.</p>
       </div>
 
       <!-- FRAMING (paper only) -->
@@ -450,6 +458,7 @@
           </div>
 
         </div>
+        <p class="form-hint ship-hint" id="shipHint">Outside the Illawarra / Sydney region? Framed prints are costly to ship, so ordering the print unframed and framing it locally usually works out better. I&rsquo;ll include a shipping quote from the framer either way.</p>
       </div>
 
       <!-- FRAME COLOUR -->
@@ -539,54 +548,49 @@
   var PRICES = {
     paper: {
       'Satin / Matte': {
-        '8x10':16,'8x12':17,'11x14':48,'12x16':52,
-        '16x20':80,'16x24':93,'20x24':101,'20x30':113,
-        '24x36':157,'30x40':221,'30x45':242,'36x48':423,
-        '10x20':60,'10x30':101,'12x24':80,'15x30':141,'20x40':161,'20x60':342,'24x48':201
+        '20x24':105,'20x30':115,'24x36':160,'30x40':225,'30x45':245,'36x48':425,
+        '10x30':105,'15x30':145,'20x40':165,'20x60':345,'24x48':205
       },
       'Hahnemuhle Photo Rag': {
-        '8x10':71,'8x12':71,'11x14':126,'12x16':197,
-        '16x20':231,'16x24':277,'20x24':395,'20x30':521,
-        '24x36':626,'30x40':1016,'30x45':1042,'36x48':1218,
-        '10x20':185,'10x30':260,'12x24':231,'15x30':336,'20x40':697,'20x60':987,'24x48':987
+        '11x14':130,'12x16':200,'16x20':235,'16x24':280,'20x24':395,'20x30':525,
+        '24x36':630,'30x40':1020,'30x45':1045,'36x48':1220,'10x20':185,'10x30':260,
+        '12x24':235,'15x30':340,'20x40':700,'20x60':990,'24x48':990
       },
       'Metallic Pearl': {
-        '8x10':70,'8x12':70,'11x14':128,'12x16':197,
-        '16x20':232,'16x24':278,'20x24':394,'20x30':522,
-        '24x36':626,'30x40':1015,'30x45':1043,'36x48':1217,
-        '10x20':185,'10x30':261,'12x24':232,'15x30':336,'20x40':695,'20x60':986,'24x48':985
+        '11x14':130,'12x16':200,'16x20':235,'16x24':280,'20x24':395,'20x30':525,
+        '24x36':630,'30x40':1015,'30x45':1045,'36x48':1220,'10x20':185,'10x30':265,
+        '12x24':235,'15x30':340,'20x40':695,'20x60':990,'24x48':985
       }
     },
     canvas: {
       'Stretched Canvas': {
-        '8x10':182,'8x12':182,'10x12':210,'12x16':252,
-        '16x20':347,'16x24':403,'20x24':455,'20x30':578,
-        '24x36':770,'30x40':875,'30x45':1008,'40x60':1488,
-        '8x8':182,'10x10':203,'12x12':203,'16x16':301,'20x20':403,'24x24':508,'30x30':788,
-        '10x20':235,'10x30':322,'15x30':455,'15x45':613,'20x40':746,'24x48':945,'30x60':1260
+        '8x10':185,'8x12':185,'10x12':210,'12x16':255,'16x20':350,'16x24':405,
+        '20x24':455,'20x30':580,'24x36':770,'30x40':875,'30x45':1010,'40x60':1490,
+        '8x8':185,'10x10':205,'12x12':205,'16x16':305,'20x20':405,'24x24':510,
+        '30x30':790,'10x20':235,'10x30':325,'15x30':455,'15x45':615,'20x40':750,
+        '24x48':945,'30x60':1260
       },
       'Framed Canvas': {
-        '8x10':322,'8x12':322,'10x12':350,'12x16':462,
-        '16x20':609,'16x24':700,'20x24':770,'20x30':928,
-        '24x36':1208,'30x40':1383,'30x45':1551,'40x60':2188,
-        '8x8':343,'10x10':343,'12x12':378,'16x16':529,'20x20':700,'24x24':858,'30x30':1225,
-        '10x20':462,'10x30':620,'15x30':788,'15x45':1050,'20x40':1183,'24x48':1453,'30x60':1908
+        '8x10':325,'8x12':325,'10x12':350,'12x16':465,'16x20':610,'16x24':700,
+        '20x24':770,'20x30':930,'24x36':1210,'30x40':1385,'30x45':1555,'40x60':2190,
+        '8x8':345,'10x10':345,'12x12':380,'16x16':530,'20x20':700,'24x24':860,
+        '30x30':1225,'10x20':465,'10x30':620,'15x30':790,'15x45':1050,'20x40':1185,
+        '24x48':1455,'30x60':1910
       }
     },
     metal: {
       'Print Only': {
-        '8x10':70,'8x12':80,'11x14':105,'12x16':117,
-        '16x20':140,'16x24':193,'20x24':210,'20x30':280,
-        '24x36':438,'30x40':508,'30x45':543,'40x60':1103,
-        '10x10':70,'12x12':88,'16x16':151,'20x20':193,'24x24':403,'30x30':473,
-        '10x20':105,'10x30':172,'12x24':140,'15x30':263,'15x45':347,'20x40':578,'20x60':648,'24x48':630,'30x60':1138
+        '11x14':105,'12x16':120,'16x20':140,'16x24':195,'20x24':210,'20x30':280,
+        '24x36':440,'30x40':510,'30x45':545,'40x60':1105,'16x16':155,'20x20':195,
+        '24x24':405,'30x30':475,'10x20':105,'10x30':175,'12x24':140,'15x30':265,
+        '15x45':350,'20x40':580,'20x60':650,'24x48':630,'30x60':1140
       },
       'Float Framed': {
-        '8x10':266,'8x12':276,'11x14':347,'12x16':425,
-        '16x20':483,'16x24':564,'20x24':627,'20x30':717,
-        '24x36':984,'30x40':1141,'30x45':1208,'40x60':2083,
-        '10x10':291,'12x12':361,'16x16':434,'20x20':564,'24x24':886,'30x30':1043,
-        '10x20':332,'10x30':469,'12x24':469,'15x30':665,'15x45':784,'20x40':1124,'20x60':1369,'24x48':1264,'30x60':1946
+        '8x10':270,'8x12':280,'11x14':350,'12x16':425,'16x20':485,'16x24':565,
+        '20x24':630,'20x30':720,'24x36':985,'30x40':1145,'30x45':1210,'40x60':2085,
+        '10x10':295,'12x12':365,'16x16':435,'20x20':565,'24x24':890,'30x30':1045,
+        '10x20':335,'10x30':470,'12x24':470,'15x30':665,'15x45':785,'20x40':1125,
+        '20x60':1370,'24x48':1265,'30x60':1950
       }
     }
   };
@@ -649,15 +653,34 @@
     return ' (' + Math.round(m[1] * 2.54) + ' \xd7 ' + Math.round(m[2] * 2.54) + ' cm)';
   }
 
-  function buildSizes(key){
+  function sizeKey(){
+    var t = state.type;
+    return t==='Fine Art Paper'?'paper': t==='Canvas'?'canvas': t==='Metal Print'?'metal':'glass';
+  }
+
+  /* A size is only offered when it has a listed price for the chosen option.
+     With no finish/style chosen yet, any size that some option offers is shown. */
+  function sizeOffered(code){
+    if (code === 'custom') return true;
+    var group = PRICES[sizeKey()];
+    if (!group) return true;                       /* glass: quoted individually */
+    if (state.sub) return !!(group[state.sub] && group[state.sub][code]);
+    for (var k in group) { if (group[k][code]) return true; }
+    return false;
+  }
+
+  /* keepSelection: rebuild after a finish/style change without losing a size that is still valid */
+  function buildSizes(key, keepSelection){
     var groups = SIZES[key] || [];
+    var previous = keepSelection ? sizeSelect.value : '';
     var html = '<option value="">— Select a size —</option>';
     groups.forEach(function(g){
-      html += '<optgroup label="'+g.g+'">';
-      g.s.forEach(function(p){ html += '<option value="'+p[0]+'">'+p[1]+cmLabel(p[0])+'</option>'; });
-      html += '</optgroup>';
+      var opts = '';
+      g.s.forEach(function(p){ if (sizeOffered(p[0])) opts += '<option value="'+p[0]+'">'+p[1]+cmLabel(p[0])+'</option>'; });
+      if (opts) html += '<optgroup label="'+g.g+'">' + opts + '</optgroup>';
     });
     sizeSelect.innerHTML = html;
+    if (previous && sizeOffered(previous)) { sizeSelect.value = previous; return; }
     state.size = '';
     hiddenSize.value = '';
     document.getElementById('labelSize').textContent = '';
@@ -730,6 +753,7 @@
       var was = chip.classList.contains('selected');
       resetChips(document.querySelector('[data-group="type"]'));
       [groupPaper,groupCanvas,groupMetal,groupFrame,groupFrameColour,groupSize].forEach(hide);
+      document.getElementById('shipHint').classList.remove('visible');
       priceDisplay.classList.remove('visible');
       resetChips(groupPaper); resetChips(groupCanvas); resetChips(groupMetal);
       resetChips(groupFrame); resetChips(groupFrameColour);
@@ -745,8 +769,7 @@
       if(val==='Fine Art Paper'){ show(groupPaper); show(groupFrame); }
       if(val==='Canvas')        { show(groupCanvas); }
       if(val==='Metal Print')   { show(groupMetal); }
-      var key = val==='Fine Art Paper'?'paper': val==='Canvas'?'canvas': val==='Metal Print'?'metal':'glass';
-      buildSizes(key);
+      buildSizes(sizeKey());
       show(groupSize);
       if(val==='Glass Print') updatePrice();
     });
@@ -762,11 +785,12 @@
         resetChips(grid);
         document.getElementById(pair[1]).textContent='';
         state.sub=''; hiddenSubOption.value='';
-        if(was){ updatePrice(); return; }
+        if(was){ buildSizes(sizeKey(), true); updatePrice(); return; }
         chip.classList.add('selected');
         state.sub = chip.getAttribute('data-value');
         hiddenSubOption.value = state.sub;
         document.getElementById(pair[1]).textContent = chip.childNodes[0].textContent.trim();
+        buildSizes(sizeKey(), true);   /* each finish has its own size range */
         updatePrice();
       });
     });
@@ -779,6 +803,7 @@
       var was = chip.classList.contains('selected');
       resetChips(frameGrid);
       hide(groupFrameColour); resetChips(groupFrameColour);
+      document.getElementById('shipHint').classList.remove('visible');
       hiddenFrame.value=''; hiddenFrameColour.value='';
       state.frame=''; state.frameColour='';
       document.getElementById('labelFrame').textContent='';
@@ -790,6 +815,7 @@
       state.frame = val;
       document.getElementById('labelFrame').textContent = chip.childNodes[0].textContent.trim();
       if(val!=='Unframed (print only)') show(groupFrameColour);
+      document.getElementById('shipHint').classList.toggle('visible', val!=='Unframed (print only)');
       updatePrice();
     });
   });
@@ -898,7 +924,7 @@
       btn.textContent='Sending...'; btn.disabled=true;
       fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
         .then(function(r){ if(r.ok){form.style.display='none';suc.style.display='block';}
-          else{btn.textContent='Send Enquiry';btn.disabled=false;alert('Something went wrong. Please email crispyscapes@outlook.com directly.');} })
+          else{btn.textContent='Send Enquiry';btn.disabled=false;alert('Something went wrong. Please email ' + ['crispyscapes','outlook.com'].join('@') + ' directly.');} })
         .catch(function(){btn.textContent='Send Enquiry';btn.disabled=false;alert('Network error. Please check your connection and try again.');});
     });
   })();
