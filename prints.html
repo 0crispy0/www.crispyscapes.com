@@ -229,10 +229,13 @@
       </div>
     </div>
 
-    <form class="print-form" id="printForm" action="https://formsubmit.co/c9c1db4e39604a718538b0a915d1702b" method="POST">
-      <input type="text" name="_honey" style="display:none">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_subject" value="Print Enquiry — crispyscapes.com">
+    <form class="print-form" id="printForm" action="https://api.web3forms.com/submit" method="POST">
+      <!-- Web3Forms access key: says which inbox the enquiry goes to. It is public by design. -->
+      <input type="hidden" name="access_key" value="8393009d-0073-4c96-a5e8-bc88b0519b61">
+      <input type="hidden" name="subject" value="Print Enquiry — crispyscapes.com">
+      <input type="hidden" name="from_name" value="Crispy Scapes website">
+      <!-- Spam honeypot: hidden from people, so only a bot would tick it -->
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
       <input type="hidden" name="print_type"      id="hiddenType"        value="">
       <input type="hidden" name="sub_option"      id="hiddenSubOption"   value="">
       <input type="hidden" name="size"            id="hiddenSize"        value="">
@@ -540,7 +543,7 @@
     </div>
   </footer>
 
-  <script src="gallery-manifest.js?v=20261223134725"></script>
+  <script src="gallery-manifest.js?v=20261223153834"></script>
   <script>
   'use strict';
 
@@ -936,9 +939,12 @@
 
       fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'},signal:controller?controller.signal:undefined})
         .then(function(r){
-          clearTimeout(timer);
-          if (r.ok) { form.style.display='none'; suc.style.display='block'; }
-          else fail('Sorry, that didn\'t send. Please try again in a minute.');
+          /* The mail service replies with JSON: only {"success": true} means it accepted the enquiry */
+          return r.json().catch(function(){ return {}; }).then(function(data){
+            clearTimeout(timer);
+            if (r.ok && data.success === true) { form.style.display='none'; suc.style.display='block'; }
+            else fail('Sorry, that didn\'t send. Please try again in a minute.');
+          });
         })
         .catch(function(){
           clearTimeout(timer);

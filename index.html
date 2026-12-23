@@ -1147,7 +1147,7 @@
       .lb-next                { right: 0.4rem; }
     }
   </style>
-  <script src="gallery-manifest.js?v=20261223134725"></script>
+  <script src="gallery-manifest.js?v=20261223153834"></script>
 </head>
 <body>
 
@@ -1498,12 +1498,13 @@
       <div class="section-rule reveal reveal-delay-1"></div>
       <div class="contact-grid">
         <div class="reveal reveal-delay-2">
-          <form class="contact-form" id="contactForm" action="https://formsubmit.co/c9c1db4e39604a718538b0a915d1702b" method="POST">
-            <!-- Spam honeypot -->
-            <input type="text" name="_honey" style="display:none">
-            <!-- Disable captcha page -->
-            <input type="hidden" name="_captcha" value="false">
-            <input type="hidden" name="_subject" value="New message from crispyscapes.com">
+          <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+            <!-- Web3Forms access key: says which inbox the message goes to. It is public by design. -->
+            <input type="hidden" name="access_key" value="8393009d-0073-4c96-a5e8-bc88b0519b61">
+            <input type="hidden" name="subject" value="New message from crispyscapes.com">
+            <input type="hidden" name="from_name" value="Crispy Scapes website">
+            <!-- Spam honeypot: hidden from people, so only a bot would tick it -->
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
             <input type="text" name="name" placeholder="Name" aria-label="Name" autocomplete="name" required>
             <input type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="email" required>
             <textarea name="message" placeholder="Message" aria-label="Message" required></textarea>
@@ -1987,13 +1988,16 @@
           headers: { 'Accept': 'application/json' },
           signal: controller ? controller.signal : undefined
         }).then(function (res) {
-          clearTimeout(timer);
-          if (res.ok) {
-            form.style.display = 'none';
-            msg.style.display  = 'block';
-          } else {
-            fail('Sorry, that didn\'t send. Please try again in a minute.');
-          }
+          /* The mail service replies with JSON: only {"success": true} means it accepted the message */
+          return res.json().catch(function () { return {}; }).then(function (data) {
+            clearTimeout(timer);
+            if (res.ok && data.success === true) {
+              form.style.display = 'none';
+              msg.style.display  = 'block';
+            } else {
+              fail('Sorry, that didn\'t send. Please try again in a minute.');
+            }
+          });
         }).catch(function () {
           clearTimeout(timer);
           if (timedOut) {
