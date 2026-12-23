@@ -304,10 +304,10 @@
 
           <div class="chip" data-value="Glass Print">Glass Print
             <div class="chip-preview">
-              <img src="images/print/Glass Prints.png" alt="Glass Print" loading="lazy">
+              <img src="images/print/Glass Shadow Frame.jpg" alt="Glass print in a timber shadow frame" loading="lazy">
               <div class="chip-preview-body">
                 <p class="chip-preview-title">Glass Print</p>
-                <p class="chip-preview-desc">Premium fine art print directly onto 6mm low-iron glass with polished edges. No lamination &mdash; image is printed into the glass itself for vibrant, frameless presentation that resists peeling and fading.</p>
+                <p class="chip-preview-desc">Your photo printed directly onto glass, then set in a timber shadow frame. No paper and no mat board &mdash; a clean, contemporary look with deep, luminous colour. Choose the frame finish below.</p>
               </div>
             </div>
           </div>
@@ -407,6 +407,95 @@
           </div>
 
         </div>
+      </div>
+
+      <!-- GLASS: SHADOW FRAME FINISH -->
+      <div class="form-group conditional-group" id="groupGlassFrame">
+        <label class="form-label">Frame Finish <span class="form-label-value" id="labelGlassFrame"></span></label>
+        <div class="chip-grid" data-group="glassFrame">
+
+          <div class="chip" data-value="Black">Black
+            <div class="chip-preview">
+              <img src="images/frames/Black.png" alt="Black frame" loading="lazy">
+              <div class="chip-preview-body">
+                <p class="chip-preview-title">Black</p>
+                <p class="chip-preview-desc">Bold and modern. Suits dramatic landscapes, night skies and high-contrast work.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="chip" data-value="White">White
+            <div class="chip-preview">
+              <img src="images/frames/White.png" alt="White frame" loading="lazy">
+              <div class="chip-preview-body">
+                <p class="chip-preview-title">White</p>
+                <p class="chip-preview-desc">Clean and bright. Ideal for coastal, snow and minimalist compositions.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="chip" data-value="Chalk">Chalk
+            <div class="chip-preview">
+              <img src="images/frames/Chalk.jpg" alt="Chalk frame" loading="lazy">
+              <div class="chip-preview-body">
+                <p class="chip-preview-title">Chalk</p>
+                <p class="chip-preview-desc">A soft, matte off-white. Gentler than pure white &mdash; lovely with misty and pastel scenes.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="chip" data-value="Cashew">Cashew
+            <div class="chip-preview">
+              <img src="images/frames/Cashew.jpg" alt="Cashew frame" loading="lazy">
+              <div class="chip-preview-body">
+                <p class="chip-preview-title">Cashew</p>
+                <p class="chip-preview-desc">Pale, lightly limed timber with visible grain. A relaxed, coastal feel.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="chip" data-value="Oak">Oak
+            <div class="chip-preview">
+              <img src="images/frames/Oak.png" alt="Oak frame" loading="lazy">
+              <div class="chip-preview-body">
+                <p class="chip-preview-title">Oak</p>
+                <p class="chip-preview-desc">Warm natural timber. Complements golden-hour and earthy-toned landscapes beautifully.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="chip" data-value="Dark Oak">Dark Oak
+            <div class="chip-preview">
+              <img src="images/frames/Dark Oak.png" alt="Dark Oak frame" loading="lazy">
+              <div class="chip-preview-body">
+                <p class="chip-preview-title">Dark Oak</p>
+                <p class="chip-preview-desc">Rich deep-toned timber. Adds depth and sophistication &mdash; pairs beautifully with moody and cinematic images.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="chip" data-value="Charcoal">Charcoal
+            <div class="chip-preview">
+              <img src="images/frames/Charcoal.jpg" alt="Charcoal frame" loading="lazy">
+              <div class="chip-preview-body">
+                <p class="chip-preview-title">Charcoal</p>
+                <p class="chip-preview-desc">Weathered grey timber. Sits quietly beside cool-toned seascapes and alpine scenes.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="chip" data-value="Wenge">Wenge
+            <div class="chip-preview">
+              <img src="images/frames/Wenge.jpg" alt="Wenge frame" loading="lazy">
+              <div class="chip-preview-body">
+                <p class="chip-preview-title">Wenge</p>
+                <p class="chip-preview-desc">Very dark brown with a strong grain. A softer alternative to black.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <p class="form-hint">Every glass print comes set in a timber shadow frame (also called a float frame). The finish you pick does not change the price.</p>
       </div>
 
       <!-- SIZE -->
@@ -543,7 +632,7 @@
     </div>
   </footer>
 
-  <script src="gallery-manifest.js?v=20261223163409"></script>
+  <script src="gallery-manifest.js?v=20261223212357"></script>
   <script>
   'use strict';
 
@@ -595,6 +684,18 @@
         '10x20':335,'10x30':470,'12x24':470,'15x30':665,'15x45':785,'20x40':1125,
         '20x60':1370,'24x48':1265,'30x60':1950
       }
+    },
+    glass: {
+      /* One style only: the price includes the timber shadow frame, whatever the finish */
+      'Shadow Framed': {
+        '8x12':415,'10x15':505,'11x14':505,'12x16':560,'12x18':595,'16x20':715,
+        '16x24':810,'20x24':900,'20x30':1045,'24x30':1150,'24x36':1295,'30x40':1615,
+        '30x45':1760,'32x48':1920,'40x60':2620,
+        '10x10':425,'12x12':485,'14x14':575,'15x15':605,'16x16':650,'18x18':715,
+        '20x20':810,'24x24':1005,'25x25':1060,'30x30':1330,'36x36':1670,'40x40':1940,
+        '10x20':595,'10x30':755,'12x24':700,'15x30':900,'15x45':1205,'20x40':1260,
+        '20x60':1705,'24x48':1600,'25x50':1690,'30x60':2155,'40x80':3410
+      }
     }
   };
 
@@ -618,9 +719,9 @@
       {g:'Custom',s:[['custom','Custom Size — note dimensions in comments']]}
     ],
     glass: [
-      {g:'Standard',s:[['8x10','8 \xd7 10″'],['8x12','8 \xd7 12″'],['11x14','11 \xd7 14″'],['12x16','12 \xd7 16″'],['16x20','16 \xd7 20″'],['16x24','16 \xd7 24″'],['20x24','20 \xd7 24″'],['20x30','20 \xd7 30″'],['24x36','24 \xd7 36″'],['30x40','30 \xd7 40″'],['30x45','30 \xd7 45″'],['36x48','36 \xd7 48″']]},
-      {g:'Square',s:[['8x8','8 \xd7 8″'],['10x10','10 \xd7 10″'],['12x12','12 \xd7 12″'],['16x16','16 \xd7 16″'],['20x20','20 \xd7 20″'],['24x24','24 \xd7 24″'],['30x30','30 \xd7 30″']]},
-      {g:'Panoramic',s:[['10x20','10 \xd7 20″'],['10x30','10 \xd7 30″'],['12x24','12 \xd7 24″'],['15x30','15 \xd7 30″'],['20x40','20 \xd7 40″'],['20x60','20 \xd7 60″'],['24x48','24 \xd7 48″'],['30x60','30 \xd7 60″']]},
+      {g:'Standard',s:[['8x12','8 \xd7 12″'],['10x15','10 \xd7 15″'],['11x14','11 \xd7 14″'],['12x16','12 \xd7 16″'],['12x18','12 \xd7 18″'],['16x20','16 \xd7 20″'],['16x24','16 \xd7 24″'],['20x24','20 \xd7 24″'],['20x30','20 \xd7 30″'],['24x30','24 \xd7 30″'],['24x36','24 \xd7 36″'],['30x40','30 \xd7 40″'],['30x45','30 \xd7 45″'],['32x48','32 \xd7 48″'],['40x60','40 \xd7 60″']]},
+      {g:'Square',s:[['10x10','10 \xd7 10″'],['12x12','12 \xd7 12″'],['14x14','14 \xd7 14″'],['15x15','15 \xd7 15″'],['16x16','16 \xd7 16″'],['18x18','18 \xd7 18″'],['20x20','20 \xd7 20″'],['24x24','24 \xd7 24″'],['25x25','25 \xd7 25″'],['30x30','30 \xd7 30″'],['36x36','36 \xd7 36″'],['40x40','40 \xd7 40″']]},
+      {g:'Panoramic',s:[['10x20','10 \xd7 20″'],['10x30','10 \xd7 30″'],['12x24','12 \xd7 24″'],['15x30','15 \xd7 30″'],['15x45','15 \xd7 45″'],['20x40','20 \xd7 40″'],['20x60','20 \xd7 60″'],['24x48','24 \xd7 48″'],['25x50','25 \xd7 50″'],['30x60','30 \xd7 60″'],['40x80','40 \xd7 80″']]},
       {g:'Custom',s:[['custom','Custom Size — note dimensions in comments']]}
     ]
   };
@@ -633,6 +734,7 @@
   var groupPaper       = document.getElementById('groupPaper');
   var groupCanvas      = document.getElementById('groupCanvas');
   var groupMetal       = document.getElementById('groupMetal');
+  var groupGlassFrame  = document.getElementById('groupGlassFrame');
   var groupSize        = document.getElementById('groupSize');
   var groupFrame       = document.getElementById('groupFrame');
   var groupFrameColour = document.getElementById('groupFrameColour');
@@ -666,7 +768,7 @@
   function sizeOffered(code){
     if (code === 'custom') return true;
     var group = PRICES[sizeKey()];
-    if (!group) return true;                       /* glass: quoted individually */
+    if (!group) return true;
     if (state.sub) return !!(group[state.sub] && group[state.sub][code]);
     for (var k in group) { if (group[k][code]) return true; }
     return false;
@@ -694,15 +796,6 @@
     priceDisplay.classList.remove('visible');
     hiddenPrice.value = '';
     if (!t || !sz) return;
-
-    /* Glass — always enquire */
-    if (t === 'Glass Print'){
-      priceDisplay.classList.add('visible');
-      priceMain.textContent = 'Enquire for pricing';
-      priceNote.textContent = 'Glass prints are quoted individually. I\'ll confirm the price when I reply.';
-      hiddenPrice.value = 'Enquire';
-      return;
-    }
 
     /* Fine Art Paper: needs frame; if framed also needs a frame colour */
     if (t === 'Fine Art Paper'){
@@ -736,12 +829,13 @@
     if (t === 'Fine Art Paper') tbl = PRICES.paper[sub];
     else if (t === 'Canvas')    tbl = PRICES.canvas[sub];
     else if (t === 'Metal Print') tbl = PRICES.metal[sub];
+    else if (t === 'Glass Print') tbl = PRICES.glass[sub];
 
     var price = tbl ? tbl[sz] : null;
     priceDisplay.classList.add('visible');
     if (price){
       priceMain.textContent = 'AUD $' + price.toLocaleString();
-      priceNote.textContent = 'Indicative price — excludes postage. Confirmed in your quote.';
+      priceNote.textContent = (t === 'Glass Print' ? 'Indicative price, timber shadow frame included' : 'Indicative price') + ' — excludes postage. Confirmed in your quote.';
       hiddenPrice.value = 'AUD $' + price;
     } else {
       priceMain.textContent = 'Enquire for pricing';
@@ -755,12 +849,13 @@
     chip.addEventListener('click', function(){
       var was = chip.classList.contains('selected');
       resetChips(document.querySelector('[data-group="type"]'));
-      [groupPaper,groupCanvas,groupMetal,groupFrame,groupFrameColour,groupSize].forEach(hide);
+      [groupPaper,groupCanvas,groupMetal,groupGlassFrame,groupFrame,groupFrameColour,groupSize].forEach(hide);
       document.getElementById('shipHint').classList.remove('visible');
       priceDisplay.classList.remove('visible');
       resetChips(groupPaper); resetChips(groupCanvas); resetChips(groupMetal);
-      resetChips(groupFrame); resetChips(groupFrameColour);
-      hiddenSubOption.value=''; hiddenFrame.value=''; hiddenFrameColour.value='';
+      resetChips(groupFrame); resetChips(groupFrameColour); resetChips(groupGlassFrame);
+      document.getElementById('labelGlassFrame').textContent='';
+      hiddenSubOption.value=''; hiddenFrame.value=''; hiddenFrameColour.value=''; hiddenPrice.value='';
       state.type=''; state.sub=''; state.size=''; state.frame=''; state.frameColour='';
       hiddenType.value='';
       document.getElementById('labelType').textContent='';
@@ -772,9 +867,14 @@
       if(val==='Fine Art Paper'){ show(groupPaper); show(groupFrame); }
       if(val==='Canvas')        { show(groupCanvas); }
       if(val==='Metal Print')   { show(groupMetal); }
+      if(val==='Glass Print')   {
+        /* Glass comes one way (in a shadow frame), so that choice is made for the visitor: only the finish is asked */
+        state.sub = 'Shadow Framed'; hiddenSubOption.value = state.sub;
+        hiddenFrame.value = 'Timber shadow frame (included)';
+        show(groupGlassFrame);
+      }
       buildSizes(sizeKey());
       show(groupSize);
-      if(val==='Glass Print') updatePrice();
     });
   });
 
@@ -820,6 +920,23 @@
       if(val!=='Unframed (print only)') show(groupFrameColour);
       document.getElementById('shipHint').classList.toggle('visible', val!=='Unframed (print only)');
       updatePrice();
+    });
+  });
+
+  /* Glass: shadow frame finish chips (the finish is sent as the frame colour) */
+  var gfGrid = document.querySelector('[data-group="glassFrame"]');
+  gfGrid.querySelectorAll('.chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      var was = chip.classList.contains('selected');
+      resetChips(gfGrid);
+      hiddenFrameColour.value=''; state.frameColour='';
+      document.getElementById('labelGlassFrame').textContent='';
+      if(was) return;
+      chip.classList.add('selected');
+      var val = chip.getAttribute('data-value');
+      hiddenFrameColour.value = val;
+      state.frameColour = val;
+      document.getElementById('labelGlassFrame').textContent = val;
     });
   });
 
@@ -897,6 +1014,7 @@
     if (t === 'Fine Art Paper' && !state.sub) return [groupPaper,  'Please choose a paper finish.'];
     if (t === 'Canvas'         && !state.sub) return [groupCanvas, 'Please choose a canvas style.'];
     if (t === 'Metal Print'    && !state.sub) return [groupMetal,  'Please choose a metal finish.'];
+    if (t === 'Glass Print'    && !state.frameColour) return [groupGlassFrame, 'Please choose a frame finish.'];
     if (!state.size) return [groupSize, 'Please choose a print size.'];
     if (t === 'Fine Art Paper') {
       if (!state.frame) return [groupFrame, 'Please choose a framing option (or Unframed).'];
