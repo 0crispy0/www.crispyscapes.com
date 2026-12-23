@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# The commit hook is a shell script: it must keep Unix (LF) line endings,
+# even on Windows, or it stops working.
+.hooks/pre-commit text eol=lf

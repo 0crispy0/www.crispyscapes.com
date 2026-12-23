@@ -1,5 +1,10 @@
 #!/bin/sh
-# CrispyScapes — auto-rebuild gallery manifest before every commit
+# CrispyScapes: rebuild the gallery manifest before every commit.
+# Tries python3, then python, then the Windows `py` launcher, because on some
+# Windows PCs `python` and `python3` are only Microsoft Store shortcuts that do
+# not run. If none of them works the commit is stopped, so a commit can never
+# go out with a stale gallery.
 echo "Rebuilding gallery manifest..."
-python3 build-gallery.py 2>/dev/null || python build-gallery.py
-git add gallery-manifest.js index.html
+python3 build-gallery.py 2>/dev/null || python build-gallery.py 2>/dev/null || py build-gallery.py || {
+  echo "Gallery build failed: no working Python found. Commit stopped."; exit 1; }
+git add gallery-manifest.js index.html prints.html
