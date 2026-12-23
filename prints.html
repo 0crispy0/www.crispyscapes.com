@@ -526,7 +526,7 @@
             <div class="chip-preview">
               <div class="chip-preview-body">
                 <p class="chip-preview-title">Float Framed Glass</p>
-                <p class="chip-preview-desc">Print raised off the backing with a visible gap between image and frame, behind premium glass. Gallery-style presentation.</p>
+                <p class="chip-preview-desc">Print raised off the backing with a visible gap between image and frame, behind clear glass. Gallery-style presentation, fitted with D-rings ready to hang.</p>
               </div>
             </div>
           </div>
@@ -535,7 +535,7 @@
             <div class="chip-preview">
               <div class="chip-preview-body">
                 <p class="chip-preview-title">Standard Frame</p>
-                <p class="chip-preview-desc">Traditional frame with mat board and glass. Classic clean presentation for any room.</p>
+                <p class="chip-preview-desc">Traditional frame with a single white mat board and clear glass. Classic clean presentation for any room, fitted with D-rings ready to hang.</p>
               </div>
             </div>
           </div>
@@ -599,6 +599,7 @@
           </div>
 
         </div>
+        <p class="form-hint">In a Standard Frame, Oak and Dark Oak cost a little more than Black or White. In a Float Frame, every colour is the same price.</p>
       </div>
 
       <!-- PRICE DISPLAY (after every option that affects it) -->
@@ -632,7 +633,7 @@
     </div>
   </footer>
 
-  <script src="gallery-manifest.js?v=20261223215007"></script>
+  <script src="gallery-manifest.js?v=20261223220002"></script>
   <script>
   'use strict';
 
@@ -696,6 +697,62 @@
         '20x20':810,'24x24':1005,'25x25':1060,'30x30':1330,'36x36':1670,'40x40':1940,
         '10x20':595,'10x30':755,'12x24':700,'15x30':900,'15x45':1205,'20x40':1260,
         '20x60':1705,'24x48':1600,'25x50':1690,'30x60':2155,'40x80':3410
+      }
+    }
+  };
+
+  /* ── Framed fine art paper ──────────────────────────────────────────────
+     Print + frame, ready to hang. Float Framed Glass costs the same in every
+     frame colour. Standard Frame (single mat, clear glass) is priced for Black
+     or White; the "Standard Frame Timber" table is the same frame in Oak or
+     Dark Oak. A size missing from a table shows "Enquire for pricing". */
+  var FRAMED = {
+    'Float Framed Glass': {
+      'Satin / Matte': {
+        '8x10':315,'8x12':395,'11x14':470,'12x16':470,'16x20':725,'16x24':870,
+        '20x24':880,'20x30':880,'10x20':540
+      },
+      'Hahnemuhle Photo Rag': {
+        '8x10':370,'8x12':450,'11x14':550,'12x16':620,'16x20':880,'16x24':1060,
+        '20x24':1180,'20x30':1300,'10x20':665
+      },
+      'Metallic Pearl': {
+        '8x10':370,'8x12':450,'11x14':555,'12x16':620,'16x20':880,'16x24':1065,
+        '20x24':1180,'20x30':1300,'10x20':665
+      }
+    },
+    'Standard Frame': {
+      'Satin / Matte': {
+        '8x10':305,'8x12':305,'11x14':355,'12x16':410,'16x20':530,'16x24':560,
+        '20x24':700,'20x30':760,'24x36':1130,'30x40':1245,'30x45':1335,'36x48':1690,
+        '10x20':415,'10x30':555,'12x24':485,'15x30':700,'20x40':1065,'24x48':1265
+      },
+      'Hahnemuhle Photo Rag': {
+        '8x10':360,'8x12':360,'11x14':435,'12x16':560,'16x20':685,'16x24':750,
+        '20x24':1005,'20x30':1180,'24x36':1610,'30x40':2060,'30x45':2155,'36x48':2505,
+        '10x20':545,'10x30':715,'12x24':640,'15x30':900,'20x40':1615,'24x48':2070
+      },
+      'Metallic Pearl': {
+        '8x10':360,'8x12':360,'11x14':440,'12x16':560,'16x20':685,'16x24':750,
+        '20x24':1005,'20x30':1180,'24x36':1610,'30x40':2055,'30x45':2160,'36x48':2500,
+        '10x20':545,'10x30':720,'12x24':640,'15x30':900,'20x40':1615,'24x48':2065
+      }
+    },
+    'Standard Frame Timber': {
+      'Satin / Matte': {
+        '8x10':355,'8x12':355,'11x14':420,'12x16':475,'16x20':615,'16x24':635,
+        '20x24':800,'20x30':870,'24x36':1255,'30x40':1385,'30x45':1490,'36x48':1860,
+        '10x20':490,'10x30':645,'12x24':570,'15x30':800,'20x40':1185,'24x48':1360
+      },
+      'Hahnemuhle Photo Rag': {
+        '8x10':410,'8x12':410,'11x14':500,'12x16':620,'16x20':770,'16x24':825,
+        '20x24':1100,'20x30':1290,'24x36':1735,'30x40':2195,'30x45':2310,'36x48':2675,
+        '10x20':620,'10x30':810,'12x24':725,'15x30':1000,'20x40':1735,'24x48':2165
+      },
+      'Metallic Pearl': {
+        '8x10':410,'8x12':410,'11x14':505,'12x16':620,'16x20':770,'16x24':825,
+        '20x24':1100,'20x30':1290,'24x36':1735,'30x40':2195,'30x45':2310,'36x48':2675,
+        '10x20':620,'10x30':810,'12x24':725,'15x30':1000,'20x40':1730,'24x48':2165
       }
     }
   };
@@ -816,12 +873,22 @@
       return;
     }
 
-    /* Fine Art Paper framed options — enquire (framing cost is variable) */
+    /* Fine Art Paper framed options — priced where the size is listed, otherwise enquire */
     if (t === 'Fine Art Paper' && frame !== 'Unframed (print only)'){
+      var fkey = frame;
+      if (frame === 'Standard Frame' && (fc === 'Oak' || fc === 'Dark Oak')) fkey = 'Standard Frame Timber';
+      var ftbl = FRAMED[fkey] ? FRAMED[fkey][sub] : null;
+      var fprice = ftbl ? ftbl[sz] : null;
       priceDisplay.classList.add('visible');
-      priceMain.textContent = 'Enquire for pricing';
-      priceNote.textContent = 'Print + framing cost confirmed in your quote.';
-      hiddenPrice.value = 'Enquire (framed)';
+      if (fprice){
+        priceMain.textContent = 'AUD $' + fprice.toLocaleString();
+        priceNote.textContent = 'Indicative price, print and frame included — excludes postage. Confirmed in your quote.';
+        hiddenPrice.value = 'AUD $' + fprice + ' (framed)';
+      } else {
+        priceMain.textContent = 'Enquire for pricing';
+        priceNote.textContent = 'This size and frame will be priced in your quote.';
+        hiddenPrice.value = 'Enquire (framed)';
+      }
       return;
     }
 
